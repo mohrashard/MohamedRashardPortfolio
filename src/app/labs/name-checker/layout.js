@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "Startup Name Generator & Real-Time Domain Checker | Mr² Labs",
+    title: "Startup Name Generator & Real-Time Domain Checker",
     description: "Generate highly-brandable startup names using AI and verify .com, .io, and .dev domain availability in real-time. A free utility by Mr² Labs.",
     keywords: [
         "Startup Name Generator",

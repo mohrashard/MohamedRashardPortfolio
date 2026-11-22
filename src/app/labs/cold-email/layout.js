@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "B2B Cold Email Generator | High-Converting Outreach | Mr² Labs",
+    title: "B2B Cold Email Generator | High-Converting Outreach",
     description: "Generate highly personalized, high-converting cold email variants for your B2B SaaS or agency. AI-driven outreach templates engineered to book calls.",
     keywords: [
         "Cold Email Generator",

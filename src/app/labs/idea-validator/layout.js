@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "Startup Idea Validator | AI Market & Feasibility Analysis | Mr² Labs",
+    title: "Startup Idea Validator | AI Market & Feasibility Analysis",
     description: "Validate your startup idea before writing a line of code. Our AI diagnostic scores your concept across market size, technical feasibility, and competition.",
     keywords: [
         "Startup Idea Validator",

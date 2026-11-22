@@ -2,6 +2,7 @@ import React from 'react';
 import Navbar from '../../components/Navbar';
 import IgniteEdCaseStudy from '../components/IgniteEdCaseStudy';
 import GrabMeCaseStudy from '../components/GrabMeCaseStudy';
+import KnightGraphicsCaseStudy from '../components/KnightGraphicsCaseStudy';
 
 export async function generateMetadata({ params }) {
     const resolvedParams = await params;
@@ -9,7 +10,7 @@ export async function generateMetadata({ params }) {
     
     if (slug === 'ignite-ed') {
         return {
-            title: "Ignite Ed Case Study | Mr² Labs - EdTech App in 14 Days",
+            title: "Ignite Ed Case Study: EdTech App in 14 Days",
             description: "How Mr² Labs built a trilingual AI-powered EdTech mobile app in 14 days for Sri Lankan students. Full case study.",
             openGraph: {
                 title: "Ignite Ed Case Study | Mr² Labs - EdTech App in 14 Days",
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }) {
     }
     if (slug === 'grabme') {
         return {
-            title: "Grab Me Case Study | Mr² Labs - PWA MVP in 72 Hours",
+            title: "GrabMe Case Study: PWA MVP in 72 Hours",
             description: "How Mr² Labs built a scalable commission-free PWA marketplace in 72 hours. Zero marketing spend. Live on day 3.",
             openGraph: {
                 title: "Grab Me Case Study | Mr² Labs - PWA MVP in 72 Hours",
@@ -53,7 +54,34 @@ export async function generateMetadata({ params }) {
             alternates: { canonical: `https://mr2labs.com/case-studies/${slug}` }
         };
     }
-    return { title: "Case Study | Mr² Labs" };
+    if (slug === 'knight-graphics') {
+        const desc = "How Mr² Labs built the Knight Graphics website and became the white-label development team behind their e-commerce and tour booking client projects.";
+        return {
+            title: "Knight Graphics Case Study: Website + White-Label Dev Partner",
+            description: desc,
+            openGraph: {
+                title: "Knight Graphics Case Study | Mr² Labs",
+                description: desc,
+                url: `https://mr2labs.com/case-studies/${slug}`,
+                siteName: "Mr² Labs",
+                images: [{ url: "https://mr2labs.com/case-studies/knight-graphics-home.jpg", width: 1536, height: 695, alt: "Knight Graphics website built by Mr² Labs" }],
+                locale: "en_US",
+                type: "website",
+            },
+            twitter: {
+                card: "summary_large_image",
+                title: "Knight Graphics Case Study | Mr² Labs",
+                description: desc,
+                images: ["https://mr2labs.com/case-studies/knight-graphics-home.jpg"],
+            },
+            alternates: { canonical: `https://mr2labs.com/case-studies/${slug}` }
+        };
+    }
+    return { title: "Case Study" };
+}
+
+export function generateStaticParams() {
+    return [{ slug: 'knight-graphics' }, { slug: 'ignite-ed' }, { slug: 'grabme' }];
 }
 
 export default async function CaseStudy({ params }) {
@@ -63,8 +91,8 @@ export default async function CaseStudy({ params }) {
     const caseStudySchema = {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": slug === 'ignite-ed' ? "How Mr² Labs Built an AI EdTech App in 14 Days" : "How Mr² Labs Built a Scalable PWA Marketplace in 72 Hours",
-        "description": slug === 'ignite-ed' ? "Full case study of Ignite Ed - a trilingual AI-powered EdTech platform built in 14 days." : "Full case study of Grab Me - a commission-free PWA marketplace built in 72 hours.",
+        "headline": slug === 'ignite-ed' ? "How Mr² Labs Built an AI EdTech App in 14 Days" : slug === 'knight-graphics' ? "Knight Graphics: From Website Client to White-Label Partner" : "How Mr² Labs Built a Scalable PWA Marketplace in 72 Hours",
+        "description": slug === 'ignite-ed' ? "Full case study of Ignite Ed - a trilingual AI-powered EdTech platform built in 14 days." : slug === 'knight-graphics' ? "How Mr² Labs built the Knight Graphics website and became their white-label development team." : "Full case study of Grab Me - a commission-free PWA marketplace built in 72 hours.",
         "author": {
             "@type": "Organization",
             "name": "Mr² Labs",
@@ -78,8 +106,8 @@ export default async function CaseStudy({ params }) {
                 "url": "https://mr2labs.com/logo.png"
             }
         },
-        "datePublished": "2026-08-09",
-        "dateModified": "2026-08-09",
+        "datePublished": slug === 'knight-graphics' ? "2026-11-22" : "2026-08-09",
+        "dateModified": slug === 'knight-graphics' ? "2026-11-22" : "2026-08-09",
         "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": `https://mr2labs.com/case-studies/${slug}`
@@ -92,6 +120,14 @@ export default async function CaseStudy({ params }) {
             <>
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudySchema) }} />
                 <IgniteEdCaseStudy />
+            </>
+        );
+    }
+    if (slug === 'knight-graphics') {
+        return (
+            <>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudySchema) }} />
+                <KnightGraphicsCaseStudy />
             </>
         );
     }

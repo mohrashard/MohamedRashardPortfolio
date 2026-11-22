@@ -1,23 +1,33 @@
-# Mr² Labs — AI & Software Development Agency
+# Mr² Labs — AI & Software Development Studio
 
-> Mr² Labs builds and ships production-ready AI-powered MVPs, full-stack applications, and automation systems for startup founders in 72 hours.
+> Mr² Labs is a founder-led software studio in Colombo, Sri Lanka, founded in December 2025 by Mohamed Rashard. It builds websites, 72-hour MVPs and AI automation for startup founders, and works as a white-label development partner for design and marketing agencies.
 
-## Key Services & Resources
+## Pricing (starting prices, USD, fixed quote after a free call)
 
-- [Home Page](https://mr2labs.com): Core agency overview, engineering philosophy, and showcase.
-- [Software Development Services](https://mr2labs.com/services): Full-stack web development, React Native mobile apps, and rapid MVP sprints.
-- [App Cost Estimator](https://mr2labs.com/cost-to-build): Interactive cost breakdowns and technology stack guides for 70+ app categories.
-- [Engineering Labs & AI Utilities](https://mr2labs.com/labs): Free tools including API testers, runway calculators, and prompt libraries.
-- [Case Studies](https://mr2labs.com/case-studies): Detailed engineering teardowns of shipped client platforms.
-- [Technical Blog](https://mr2labs.com/blog): In-depth articles on software architecture, AI agents, and startup development.
-- [Client Testimonials](https://mr2labs.com/testimonials): Verified feedback from startup founders and enterprise partners.
+- Business website: from $1,500
+- 72-hour MVP sprint (core product live in 72 hours): from $2,500
+- AI automation or internal tool: from $2,000
+- Agencies: white-label at wholesale prices (agency keeps the margin), or a 20% referral fee for introducing a client.
+
+## Key Pages
+
+- [Home Page](https://mr2labs.com): Overview, recent work, client testimonials and founder intro.
+- [Services](https://mr2labs.com/services): Web apps, React Native mobile apps, MVP sprints and AI automation.
+- [Pricing](https://mr2labs.com/pricing): Starting prices and what is included.
+- [White-Label for Agencies](https://mr2labs.com/white-label): How agencies partner with Mr² Labs (white-label or referral).
+- [Case Studies](https://mr2labs.com/case-studies): Client, partner and in-house projects.
+- [Testimonials](https://mr2labs.com/testimonials): Feedback from founders and agency partners.
+- [App Cost Estimator](https://mr2labs.com/cost-to-build): Cost breakdowns and stack guides by app type.
+- [Free Tools](https://mr2labs.com/labs): Calculators, generators and AI utilities.
+- [Blog](https://mr2labs.com/blog): Articles on software architecture, AI and building startups.
 
 ## Featured Case Studies
 
-- [Ignite Ed Case Study](https://mr2labs.com/case-studies/ignite-ed): Trilingual AI-powered EdTech mobile app built in 14 days.
-- [Grab Me Case Study](https://mr2labs.com/case-studies/grabme): Commission-free PWA marketplace for local technicians built in 72 hours.
+- [Knight Graphics](https://mr2labs.com/case-studies/knight-graphics): Website for a Colombo creative studio, followed by white-label e-commerce (Stripe) and tour booking (PayHere) platforms built for their clients.
+- [Ignite Ed](https://mr2labs.com/case-studies/ignite-ed): Trilingual (Sinhala, Tamil, English) AI-powered EdTech app; admin panel built in 48 hours.
+- [GrabMe](https://mr2labs.com/case-studies/grabme): Commission-free home services marketplace PWA built in under 72 hours.
 
-## Contact & Intake
+## Contact
 
-- [Request Technical Audit](https://mr2labs.com/services#audit-form): Free application architecture and performance audit request.
-- [Email Contact](mailto:growth@mr2labs.com): Direct founder and engineering lead inquiry line.
+- [Book a Free Call](https://mr2labs.com/book): 20-minute video call with the founder.
+- [Email](mailto:growth@mr2labs.com): Direct line to the founder.

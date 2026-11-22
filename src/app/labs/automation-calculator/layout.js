@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "Process Automation Calculator | ROI & Capital Burn Analysis | Mr² Labs",
+    title: "Process Automation Calculator | ROI & Capital Burn Analysis",
     description: "Quantify exactly how much capital your business burns on manual data entry and repetitive tasks per year. Get a custom AI automation architecture to eliminate it.",
     keywords: [
         "Process Automation Calculator",

@@ -4,6 +4,7 @@ import AuditForm from './AuditForm';
 import SocialProofTicker from '../components/SocialProofTicker';
 import AvailabilityBadge from '../components/AvailabilityBadge';
 import Navbar from '../components/Navbar';
+import FounderCard from '../components/FounderCard';
 import { Terminal, Zap, Cpu, ShieldCheck, Layers, Clock, Server, ShieldOff, SearchCode, FileCode2, PlaySquare, ChevronRight, ArrowRight, Workflow, LayoutTemplate, CheckCircle2, Smartphone, Network, Database, Code2, AlertCircle, Activity, Mail, MapPin, Globe } from 'lucide-react';
 import DifferenceSection from './DifferenceSection';
 import PipelineSection from './PipelineSection';
@@ -17,7 +18,7 @@ const fontLabel = { fontFamily: "'Geist Mono', 'Geist', monospace" };
 // SEO & GEO OPTIMIZED METADATA
 // ============================================================
 export const metadata = {
-    title: "Software Development Services | Mr² Labs",
+    title: "Software Development Services",
     description: "From MVP to scale - we offer full-stack development, React Native mobile apps, AI integration, and rapid product delivery.",
     openGraph: {
         title: "Software Development Services | Mr² Labs",
@@ -55,8 +56,8 @@ export default function Services() {
             "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
-                { "@type": "Question", "name": "How long does it take to deploy an MVP?", "acceptedAnswer": { "@type": "Answer", "text": "We deploy production-grade MVPs in 48 to 72 hours. Production scale is achieved in weeks. Velocity is built into our architecture." } },
-                { "@type": "Question", "name": "How much does it cost to engineer a custom AI architecture?", "acceptedAnswer": { "@type": "Answer", "text": "Our firm operates strictly on fixed-price sprints with zero scope creep. Initiate an audit, and our engineers will provide a deterministic proposal." } },
+                { "@type": "Question", "name": "How long does it take to deploy an MVP?", "acceptedAnswer": { "@type": "Answer", "text": "We deploy production-grade MVPs in 72 hours. Production scale is achieved in weeks. Velocity is built into our architecture." } },
+                { "@type": "Question", "name": "How much does it cost to engineer a custom AI architecture?", "acceptedAnswer": { "@type": "Answer", "text": "Every project is fixed-price. Websites start from $1,500, AI automation from $2,000 and 72-hour MVPs from $2,500. After a free 20-minute call you get a fixed quote for your exact scope." } },
                 { "@type": "Question", "name": "Do you deploy for international clients?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Mr² Labs serves startups and enterprises globally, ensuring highly asynchronous, zero-friction engineering partnerships." } },
                 { "@type": "Question", "name": "What is the System Architecture Audit?", "acceptedAnswer": { "@type": "Answer", "text": "Our lead engineers analyze your technical debt, identify automation leverage points, and architect a scalable infrastructure path. Completely transparent, deterministic analysis." } }
             ]
@@ -65,46 +66,51 @@ export default function Services() {
 
     const caseStudies = [
         {
-            title: "Ignite Ed",
-            client: "Prominent Creator // EdTech Startup",
-            problem: "Required a scalable educational ecosystem capable of natively serving students in Sinhala, Tamil, and English without extended development cycles.",
-            built: "Architected a production-ready admin panel in 48 hours and deployed a React Native mobile application utilizing the Gemini API for native trilingual AI processing.",
-            result: "Full trilingual ecosystem engineered and production-ready for immediate launch."
+            title: "Knight Graphics",
+            client: "Client + White-Label Partner // Creative Studio",
+            problem: "A Colombo creative studio needed a website that showed off their work, ranked on Google and turned visitors into inquiries.",
+            built: "Designed and built their Next.js website with GSAP and 3D motion, a portfolio, SEO blog, inquiry form and WhatsApp contact. Live at knightgraphics.io.",
+            result: "They made us their white-label development team for client projects.",
+            href: "/case-studies/knight-graphics"
         },
         {
-            title: "BizFinder AI",
-            client: "B2B SaaS Product // Design Agencies",
-            problem: "Design agencies were burning hundreds of billable hours manually discovering, qualifying, and managing B2B prospect outreach.",
-            built: "Engineered a high-speed, database-free automation pipeline utilizing the Gemini API to autonomously discover and route high-intent decision-makers.",
-            result: "Eliminated manual prospecting entirely, replacing it with a zero-touch AI workflow."
+            title: "Halal Grocery Store",
+            client: "White-Label for Knight Graphics // E-commerce",
+            problem: "An overseas halal grocery retailer needed to sell online, with card payments and an easy way to manage stock and orders.",
+            built: "Built a full online store with Stripe checkout and webhooks, plus an admin panel for products, orders, customers, coupons, banners and wholesale inquiries.",
+            result: "Delivered under our partner's brand.",
+            href: "/case-studies/knight-graphics#white-label"
+        },
+        {
+            title: "Tour Booking Platform",
+            client: "White-Label for Knight Graphics // Travel",
+            problem: "A Sri Lankan private tour operator needed international travellers to browse tours and book and pay online.",
+            built: "Built tours, destinations, experiences and fleet pages, a booking flow with PayHere payments and live currency conversion, and an 8-module admin panel.",
+            result: "Delivered under our partner's brand.",
+            href: "/case-studies/knight-graphics#white-label"
+        },
+        {
+            title: "Ignite Ed",
+            client: "Client // EdTech",
+            problem: "A well-known Sri Lankan education creator needed a learning app that works natively in Sinhala, Tamil and English.",
+            built: "Shipped the admin panel in 48 hours, then a React Native app using the Gemini API for trilingual AI features.",
+            result: "Built and launching soon.",
+            href: "/case-studies/ignite-ed"
         },
         {
             title: "GrabMe",
-            client: "Proprietary Platform // Sri Lankan Market",
-            problem: "The local market lacked a centralized, high-velocity digital marketplace to reliably connect buyers with vetted home service providers.",
-            built: "Architected and deployed Sri Lanka's premiere local home services marketplace (PWA) from raw concept to a live, secured infrastructure.",
-            result: "Production MVP deployed and validated within a single 48-hour development sprint."
+            client: "Our Product // Marketplace",
+            problem: "Sri Lankan technicians relied on WhatsApp groups and brokers who take big commissions on every job.",
+            built: "Built a home-services marketplace PWA where customers find workers without signing up and workers pay a flat subscription.",
+            result: "Concept to live MVP in under 48 hours.",
+            href: "/case-studies/grabme"
         },
         {
-            title: "Sonic Portal",
-            client: "Open Source // Local Infrastructure",
-            problem: "High-fidelity TTS and voice enhancement workflows were bottlenecked by expensive, high-latency cloud SaaS subscriptions.",
-            built: "Engineered a custom, offline desktop architecture to process advanced AI audio and content creation workflows entirely on local hardware.",
-            result: "Achieved zero-latency processing while eliminating external cloud dependencies."
-        },
-        {
-            title: "Bypass",
-            client: "Open Source // Content Automation",
-            problem: "Video editing for marketing campaigns required tedious, repetitive manual labor that bottlenecked product distribution.",
-            built: "Built a fully automated, local AI video editing software pipeline specifically optimized for high-volume content creation and marketing.",
-            result: "Scaled marketing output exponentially with zero recurring SaaS costs."
-        },
-        {
-            title: "Alt Cut",
-            client: "Proprietary Product // In Development",
-            problem: "Video editors are trapped using legacy, subscription-heavy timeline editors that lack context-aware AI integration.",
-            built: "Currently engineering an AI-native video editing platform designed to act as the 'Cursor IDE' for video editors.",
-            result: "Active alpha engineering phase. Replacing legacy CapCut workflows."
+            title: "BizFinder AI",
+            client: "Internal Tool // AI Automation",
+            problem: "Finding and qualifying B2B leads by hand was eating hours every week.",
+            built: "Built an AI pipeline with the Gemini API that finds businesses, checks fit and hands over qualified leads, with no database to maintain.",
+            result: "Manual lead research replaced by an automated workflow."
         }
     ];
 
@@ -132,8 +138,8 @@ export default function Services() {
         },
         {
             step: "03",
-            title: "48-Hour Production Deployment",
-            desc: "We bypass corporate lag. Core business logic, UI, and database schemas are engineered and deployed to a live, secure staging URL within 48 to 72 hours.",
+            title: "72-Hour Production Deployment",
+            desc: "We bypass corporate lag. Core business logic, UI, and database schemas are engineered and deployed to a live, secure staging URL within 72 hours.",
             icon: <Zap size={18} />,
             color: "text-[var(--accent)] border-[var(--accent)]/30 bg-[var(--accent)]/10 shadow-md border border-white/5",
             glow: true
@@ -265,15 +271,15 @@ export default function Services() {
 
                         {/* Main Command Headline */}
                         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[68px] font-extrabold text-zinc-50 tracking-tight leading-[1.1] sm:leading-[1.02] max-w-4xl hero-item-2" style={fontHeadline}>
-                            High-Velocity AI & <br className="hidden sm:block" />
+                            AI &amp; Software Development <br className="hidden sm:block" />
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--primary)] via-[var(--accent)] to-zinc-50">
-                                Software Infrastructure.
+                                for Founders &amp; Agencies.
                             </span>
                         </h1>
 
                         {/* 3 Second Hook Subtitle */}
                         <h2 className="text-lg sm:text-xl md:text-2xl font-medium text-zinc-300 max-w-3xl hero-item-3" style={fontBody}>
-                            <span className="text-[var(--primary)] font-semibold">Stop paying for slow agency bloat.</span> Get production-grade SaaS, MVPs, and custom AI workflows engineered and live in 48 to 72 hours.
+                            <span className="text-[var(--primary)] font-semibold">Stop paying for slow agency bloat.</span> Get production-grade SaaS, MVPs, and custom AI workflows engineered and live in 72 hours.
                         </h2>
 
                         <p className="text-zinc-400 max-w-xl text-xs sm:text-sm md:text-base leading-relaxed font-light opacity-90 mx-auto px-2 sm:px-0 hero-item-4" style={fontBody}>
@@ -283,20 +289,20 @@ export default function Services() {
                         {/* Primary Action Row */}
                         <div className="flex flex-col sm:flex-row items-center gap-4 mt-2 pt-2 hero-item-5">
                             <a
-                                href="#audit-form"
+                                href="/book"
                                 className="w-full sm:w-auto px-8 py-4 bg-[var(--primary)] hover:bg-[#0055d4] text-white text-[11px] md:text-xs font-bold tracking-[0.15em] uppercase rounded-full transition-all duration-300 flex items-center justify-center gap-2 shadow-md border border-white/5 hover:shadow-md border border-white/5 hover:-translate-y-0.5"
                                 style={fontLabel}
                             >
-                                <span>Initiate System Audit</span>
+                                <span>Book a Free Call</span>
                                 <ArrowRight size={14} />
                             </a>
                             <a
-                                href={`mailto:${process.env.NEXT_PUBLIC_REPLY_TO_EMAIL}`}
+                                href="/pricing"
                                 className="w-full sm:w-auto px-8 py-4 border border-white/10 bg-gradient-to-br from-white/[0.05] to-transparent hover:from-white/[0.08] hover:to-white/[0.02] text-zinc-300 hover:text-white text-[11px] md:text-xs font-bold tracking-[0.15em] uppercase rounded-full backdrop-blur-2xl transition-all duration-300 flex items-center justify-center gap-2 shadow-[0_8px_32px_rgba(0,0,0,0.2)] hover:shadow-[0_8px_32px_rgba(0,0,0,0.3)] hover:-translate-y-0.5"
                                 style={fontLabel}
                             >
                                 <Terminal size={14} className="text-[var(--accent)]" />
-                                <span>Request Deployment</span>
+                                <span>See Pricing</span>
                             </a>
                         </div>
                     </div>
@@ -313,7 +319,7 @@ export default function Services() {
                         <div className="relative z-10 flex flex-col md:flex-row justify-between items-center gap-12 md:gap-4">
                             {[
                                 {
-                                    value: "48-72h", label: "MVP Deployment",
+                                    value: "72h", label: "MVP Deployment",
                                     icon: <Zap size={24} />,
                                     ringColor: "border-[var(--accent)]/30", hoverRing: "group-hover:border-[var(--accent)]/60",
                                     glowColor: "shadow-md border border-white/5", iconColor: "text-[var(--accent)]"
@@ -400,7 +406,7 @@ export default function Services() {
                                         <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--accent)] opacity-75"></span>
                                         <span className="relative inline-flex rounded-full h-2 w-2 bg-[var(--accent)]"></span>
                                     </span>
-                                    Intake // Diagnostics
+                                    Free Code Review
                                 </div>
 
                                 <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-zinc-50 mb-6 tracking-tight leading-[1.05]" style={fontHeadline}>
@@ -453,7 +459,7 @@ export default function Services() {
                                             style={fontLabel}
                                         >
                                             <span className="relative z-10 flex items-center gap-2">
-                                                Initiate Audit
+                                                Request Free Review
                                                 <ChevronRight size={18} className="group-hover/btn:translate-x-1.5 transition-transform duration-300" />
                                             </span>
                                             {/* Shimmer effect */}
@@ -568,11 +574,11 @@ export default function Services() {
                                             High-Velocity SaaS
                                         </h2>
                                         <p className="text-zinc-400 leading-relaxed mb-8 text-sm sm:text-base" style={fontBody}>
-                                            Taking raw ideas to live URLs in 48-72 hours. We architect highly secure, edge-optimized Next.js and Supabase platforms built to handle real traffic immediately.
+                                            Taking raw ideas to live URLs in 72 hours. We architect highly secure, edge-optimized Next.js and Supabase platforms built to handle real traffic immediately.
                                         </p>
 
                                         <ul className="mb-10 space-y-4 flex-grow">
-                                            {['B2B SaaS Architectures', 'Two-Sided Marketplaces', 'Admin & Telemetry Dashboards', 'Progressive Web Apps (PWA)'].map((item, i) => (
+                                            {['B2B SaaS Architectures', 'Two-Sided Marketplaces', 'Admin Dashboards', 'Progressive Web Apps (PWA)'].map((item, i) => (
                                                 <li key={i} className="flex items-start gap-4 text-sm text-zinc-300 font-medium group/list" style={fontBody}>
                                                     <span className="mt-0.5 flex items-center justify-center w-5 h-5 rounded-full bg-white/[0.05] border border-white/[0.1] group-hover/list:border-[var(--primary)] group-hover/list:bg-[var(--primary)]/20 transition-colors">
                                                         <CheckCircle2 size={12} className="text-[var(--primary)]" />
@@ -673,14 +679,14 @@ export default function Services() {
                             <div className="mb-16 border-b border-white/[0.06] pb-12" data-animate="slide-up">
                                 <div className="inline-flex items-center gap-2 px-3 py-1.5 mb-6 rounded border border-white/[0.08] bg-white/[0.02] text-zinc-400 text-[10px] font-bold uppercase tracking-[0.2em]" style={fontLabel}>
                                     <Terminal size={14} className="text-[var(--primary)]" />
-                                    <span>[ ] Deployment Log - {new Date().getFullYear()}</span>
+                                    <span>[ ] Recent Work</span>
                                 </div>
                                 <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
                                     <h2 className="text-4xl md:text-5xl font-extrabold text-zinc-100 tracking-tight leading-[1.05] max-w-lg" style={fontHeadline}>
-                                        Systems We've <br />Shipped to Production.
+                                        Projects We've <br />Shipped.
                                     </h2>
                                     <p className="text-zinc-500 text-sm max-w-xs leading-relaxed sm:text-right" style={fontBody}>
-                                        Every engagement below moved from brief to deployed infrastructure in under 72 hours.
+                                        Client projects, white-label builds for agency partners, and products we built for ourselves.
                                     </p>
                                 </div>
                             </div>
@@ -743,7 +749,7 @@ export default function Services() {
                                         <div className="relative z-10 flex flex-col justify-between gap-6">
                                             <div className="p-5 rounded-xl bg-[#050505] border border-white/[0.04] group-hover:border-[var(--primary)]/30 group-hover:bg-gradient-to-br group-hover:from-[var(--primary)]/10 group-hover:to-transparent transition-all duration-500 shadow-lg">
                                                 <div className="text-[10px] font-black uppercase tracking-[0.25em] text-zinc-500 group-hover:text-[var(--primary)] mb-3 transition-colors" style={fontLabel}>
-                                                    Production ROI
+                                                    Outcome
                                                 </div>
                                                 <p className="text-zinc-50 text-sm font-semibold leading-relaxed" style={fontHeadline}>
                                                     {study.result}
@@ -751,11 +757,11 @@ export default function Services() {
                                             </div>
 
                                             <a
-                                                href="#audit-form"
+                                                href={study.href || "/book"}
                                                 className="group/cta inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-zinc-500 hover:text-[var(--accent)] transition-colors duration-300 self-start mt-auto"
                                                 style={fontLabel}
                                             >
-                                                <span>Deploy Similar System</span>
+                                                <span>{study.href ? "Read the Case Study" : "Build Something Similar"}</span>
                                                 <ChevronRight size={14} className="group-hover/cta:translate-x-1 transition-transform" />
                                             </a>
                                         </div>
@@ -767,9 +773,9 @@ export default function Services() {
                             <div className="mt-16 pt-8 border-t border-white/[0.05] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
                                 <div className="flex flex-wrap gap-x-8 gap-y-3">
                                     {[
-                                        "NDA-Protected Engagements",
-                                        "48–72h Delivery SLA",
-                                        "100% Production Deployments",
+                                        "NDA on Request",
+                                        "72-Hour MVPs",
+                                        "Fixed Price Upfront",
                                     ].map((label, i) => (
                                         <span key={i} className="text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-700" style={fontLabel}>
                                             {label}
@@ -777,10 +783,10 @@ export default function Services() {
                                     ))}
                                 </div>
                                 <a
-                                    href="#audit-form"
+                                    href="/book"
                                     className="flex-shrink-0 group/main inline-flex items-center gap-3 px-5 py-2.5 rounded-lg bg-white/[0.04] border border-white/[0.08] hover:bg-white/[0.08] hover:border-white/[0.15] transition-all duration-300"
                                 >
-                                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-zinc-300 group-hover/main:text-white transition-colors" style={fontLabel}>Start an Engagement</span>
+                                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-zinc-300 group-hover/main:text-white transition-colors" style={fontLabel}>Book a Free Call</span>
                                     <ChevronRight size={12} className="text-zinc-500 group-hover/main:text-white group-hover/main:translate-x-0.5 transition-all" />
                                 </a>
                             </div>
@@ -814,18 +820,18 @@ export default function Services() {
                                     </div>
 
                                     <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-zinc-50 tracking-tight leading-[1.05] mb-12" style={fontHeadline}>
-                                        Immutable <br />
+                                        Our <br />
                                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--primary)] to-[var(--accent)]">
-                                            Guarantees.
+                                            Promises.
                                         </span>
                                     </h2>
 
                                     {/* Telemetry Metric Blocks */}
                                     <div className="relative space-y-8 pt-8 before:absolute before:inset-y-8 before:left-0 before:w-px before:bg-gradient-to-b before:from-[var(--primary)]/50 before:via-white/10 before:to-transparent pl-8">
                                         {[
-                                            { value: "48h", label: "To First Production Deployment" },
+                                            { value: "72h", label: "To First Production Deployment" },
                                             { value: "Zero", label: "Hidden Fees, Retainers, or Bloat" },
-                                            { value: "100%", label: "Architectures Shipped to Live URLs", pulse: true },
+                                            { value: "100%", label: "Of the Code Owned by You", pulse: true },
                                         ].map((m, i) => (
                                             <div key={i} className="group/metric relative">
                                                 {/* Timeline Node */}
@@ -855,8 +861,8 @@ export default function Services() {
                                         {
                                             index: "01",
                                             title: "Sprint Velocity",
-                                            detail: "48–72h Delivery",
-                                            desc: "We architect production-ready MVPs in 48-72 hours. We bypass standard agency lag through elite, founder-led engineering and zero-overhead deployment cycles.",
+                                            detail: "72h Delivery",
+                                            desc: "We architect production-ready MVPs in 72 hours. We bypass standard agency lag through elite, founder-led engineering and zero-overhead deployment cycles.",
                                             icon: <Zap size={20} />,
                                             color: "text-[var(--accent)]",
                                             hoverGlow: "group-hover:border-[var(--accent)]/30 group-hover:shadow-md border border-white/5 group-hover:from-[var(--accent)]/10"
@@ -872,9 +878,9 @@ export default function Services() {
                                         },
                                         {
                                             index: "03",
-                                            title: "Continuous Telemetry",
+                                            title: "Ongoing Support",
                                             detail: "Post-Launch Ops",
-                                            desc: "Deployment is just the baseline. We monitor system health, manage infrastructure scaling, and maintain edge performance long after the initial launch.",
+                                            desc: "Launch is just the start. We fix issues, keep things running smoothly and help you grow long after the first version goes live.",
                                             icon: <Activity size={20} />,
                                             color: "text-[var(--primary)]",
                                             hoverGlow: "group-hover:border-[var(--primary)]/30 group-hover:shadow-md border border-white/5 group-hover:from-[var(--primary)]/10"
@@ -925,6 +931,8 @@ export default function Services() {
                         </div>
                     </section>
 
+                    <FounderCard />
+
                     {/* ============================================================
                     AUDIT FORM
                 ============================================================ */}
@@ -961,31 +969,31 @@ export default function Services() {
                                 {/* Status Label */}
                                 <div className="inline-flex items-center gap-2 mb-8 px-4 py-1.5 rounded border border-white/[0.1] bg-white/[0.03] text-zinc-400 text-[10px] font-bold uppercase tracking-[0.2em] backdrop-blur-md" style={fontLabel} data-animate="slide-up" data-delay="1">
                                     <Terminal size={14} className="text-[var(--accent)]" />
-                                    <span>[ ] System Status: Ready For Deployment</span>
+                                    <span>[ ] Ready When You Are</span>
                                 </div>
 
                                 {/* Core Command Headline */}
                                 <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 tracking-tight text-zinc-50 leading-[1.1]" style={fontHeadline} data-animate="slide-up" data-delay="2">
-                                    Bypass the lag.<br />
+                                    Ready to build?<br />
                                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--primary)] to-[var(--accent)]">
-                                        Initiate Architecture.
+                                        Let's talk.
                                     </span>
                                 </h2>
 
                                 {/* Sub-copy */}
                                 <p className="text-sm md:text-base text-zinc-400 max-w-2xl mx-auto mb-10 leading-relaxed" style={fontBody} data-animate="slide-up" data-delay="3">
-                                    Stop burning capital on endless discovery phases. Request a technical diagnostic, and we will map out exactly how your custom Next.js and AI infrastructure can be live in 48 to 72 hours.
+                                    Book a free 20-minute call. Tell us what you want to build and leave with a clear plan and a fixed price. Your core product can be live in 72 hours.
                                 </p>
 
                                 {/* Action Row */}
                                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto mb-16" data-animate="slide-up" data-delay="4">
                                     <a
-                                        href="#audit-form"
+                                        href="/book"
                                         className="group/btn relative flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-4 rounded bg-[var(--primary)] text-zinc-50 font-bold text-xs tracking-[0.15em] uppercase hover:bg-[#0055d4] transition-all duration-300 shadow-md border border-white/5 hover:shadow-md border border-white/5 hover:-translate-y-0.5 overflow-hidden"
                                         style={fontLabel}
                                     >
                                         <span className="relative z-10 flex items-center gap-2">
-                                            Request Diagnostic
+                                            Book a Free Call
                                             <ChevronRight size={16} className="group-hover/btn:translate-x-1 transition-transform" />
                                         </span>
                                     </a>
@@ -996,7 +1004,7 @@ export default function Services() {
                                         style={fontLabel}
                                     >
                                         <Mail size={16} className="text-zinc-500 group-hover/mail:text-zinc-300 transition-colors" />
-                                        <span>Direct Link</span>
+                                        <span>Email Us</span>
                                     </a>
                                 </div>
 

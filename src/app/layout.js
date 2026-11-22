@@ -115,7 +115,7 @@ export default function RootLayout({ children }) {
         "logo": "https://mr2labs.com/mr-squared-logo.webp",
         "description": "AI and software development agency specializing in rapid MVP delivery for founders.",
         "email": "growth@mr2labs.com",
-        "foundingDate": "2024",
+        "foundingDate": "2025-12",
         "sameAs": [
             "https://www.linkedin.com/company/mr2labs",
             "https://x.com/mrr_labs",
@@ -154,7 +154,7 @@ export default function RootLayout({ children }) {
                 "name": "How fast can you build a SaaS MVP?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "We ship production-ready MVPs in as little as 48 to 72 hours, depending on the complexity of the feature set and AI integrations required."
+                    "text": "We ship production-ready MVPs in 72 hours, depending on the complexity of the feature set and AI integrations required."
                 }
             },
             {

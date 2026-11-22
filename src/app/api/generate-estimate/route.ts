@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { SITE_URL } from '@/lib/site';
 import { createClient } from '@supabase/supabase-js';
 import { Resend } from 'resend';
 import { EstimateData } from '@/types/pseo';
@@ -231,7 +232,7 @@ export async function POST(req: NextRequest) {
     <hr style="border:0;border-top:1px solid #e2e8f0;margin:28px 0;">
     <p style="margin:0 0 4px;color:#0f172a;font-size:14px;font-weight:700;">Mohamed Rashard</p>
     <p style="margin:0 0 10px;color:#64748b;font-size:12px;">Founder, Mr² Labs · Software Engineer</p>
-    <a href="${process.env.NEXT_PUBLIC_SITE_URL}" style="color:#2563eb;font-size:12px;text-decoration:none;">mr2labs.com</a>
+    <a href="${SITE_URL}" style="color:#2563eb;font-size:12px;text-decoration:none;">mr2labs.com</a>
   </td></tr>
 
   <!-- FOOTER -->

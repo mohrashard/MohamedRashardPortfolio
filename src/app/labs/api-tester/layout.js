@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "API Response Time & Latency Tester | Mr² Labs",
+    title: "API Response Time & Latency Tester",
     description: "Ping any public API endpoint to analyze latency, payload efficiency, and server response time. Get an AI-driven architectural verdict on your infrastructure.",
     keywords: [
         "API Response Time Tester",

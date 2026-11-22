@@ -3,7 +3,7 @@ import Navbar from '../components/Navbar';
 import ScrollObserver from '../services/ScrollObserver';
 
 export const metadata = {
-    title: "Privacy Policy | Mr² Labs",
+    title: "Privacy Policy",
     description: "Mr² Labs privacy policy - how we collect, use, and protect your data across our software and AI services.",
     alternates: { canonical: "https://mr2labs.com/privacy" },
 };

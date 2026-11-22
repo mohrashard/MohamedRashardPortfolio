@@ -6,11 +6,11 @@ import AvailabilityBadge from '../components/AvailabilityBadge';
 import { ArrowRight } from 'lucide-react';
 
 export const metadata = {
-    title: "Case Studies | Mr² Labs - Real Products We've Built",
-    description: "Explore how Mr² Labs built an AI EdTech platform in 14 days and a PWA marketplace in 72 hours for real founders.",
+    title: "Case Studies: Real Products We've Built",
+    description: "See how Mr² Labs built a studio website and white-label platforms for Knight Graphics, an AI EdTech app in 14 days and a PWA marketplace in 72 hours.",
     openGraph: {
         title: "Case Studies | Mr² Labs - Real Products We've Built",
-        description: "Explore how Mr² Labs built an AI EdTech platform in 14 days and a PWA marketplace in 72 hours for real founders.",
+        description: "See how Mr² Labs built a studio website and white-label platforms for Knight Graphics, an AI EdTech app in 14 days and a PWA marketplace in 72 hours.",
         url: "https://mr2labs.com/case-studies",
         siteName: "Mr² Labs",
         images: [
@@ -27,7 +27,7 @@ export const metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Case Studies | Mr² Labs - Real Products We've Built",
-        description: "Explore how Mr² Labs built an AI EdTech platform in 14 days and a PWA marketplace in 72 hours for real founders.",
+        description: "See how Mr² Labs built a studio website and white-label platforms for Knight Graphics, an AI EdTech app in 14 days and a PWA marketplace in 72 hours.",
         images: ["https://mr2labs.com/og/case-studies.png"],
         creator: "@mr2labs",
     },
@@ -36,6 +36,16 @@ export const metadata = {
 
 export default function CaseStudiesIndex() {
     const caseStudies = [
+        {
+            slug: 'knight-graphics',
+            title: 'Knight Graphics',
+            tag: 'Client + White-Label Partner',
+            desc: 'We built the website for a Colombo creative studio, then became the development team behind their client projects: an e-commerce store and a tour booking platform.',
+            logo: '/case-studies/knight-graphics-logo.png',
+            color: 'var(--primary)',
+            bgClasses: 'hover:border-[var(--primary)] shadow-[0_0_0_rgba(0,102,255,0)] hover:shadow-[0_15px_40px_rgba(0,102,255,0.15)]',
+            gradient: 'from-[var(--primary)]/20'
+        },
         {
             slug: 'ignite-ed',
             title: 'Ignite Ed',
@@ -84,7 +94,7 @@ export default function CaseStudiesIndex() {
                         <AvailabilityBadge />
                         <span className="hidden sm:block text-zinc-700 text-xs">•</span>
                         <span className="text-[10px] sm:text-[11px] font-bold tracking-[0.2em] text-zinc-400 font-mono">
-                            <span className="text-[var(--primary)] mr-1">&gt;_</span> HIGH-VELOCITY ARCHITECTURES. PROVEN SCALE.
+                            <span className="text-[var(--primary)] mr-1">&gt;_</span> CLIENT WORK. WHITE-LABEL BUILDS. OUR OWN PRODUCTS.
                         </span>
                     </div>
                     <h1 className="text-5xl sm:text-6xl md:text-7xl font-black tracking-tight leading-[1.05] font-['Plus_Jakarta_Sans',sans-serif] mb-6">
@@ -92,7 +102,7 @@ export default function CaseStudiesIndex() {
                         <span className="bg-gradient-to-r from-[var(--primary)] to-[var(--accent)] text-transparent bg-clip-text">Case Studies.</span>
                     </h1>
                     <p className="text-zinc-400 text-lg md:text-xl max-w-2xl mx-auto font-['Inter',sans-serif] leading-relaxed">
-                        Explore how we partner with ambitious founders to build and scale high-performance digital products at unprecedented speeds.
+                        Real projects for real clients and partners, plus the products we build for ourselves.
                     </p>
                 </div>
 

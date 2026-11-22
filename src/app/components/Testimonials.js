@@ -36,7 +36,7 @@ const cardVariants = {
 // ── Data ──────────────────────────────────────────────────────
 // Hero row - 3 big punchy numbers
 const heroMetrics = [
-    { value: "48–72h", label: "Scope to Live URL",        accent: "#0066ff" },
+    { value: "72h", label: "Scope to Live URL",        accent: "#0066ff" },
     { value: "100%",   label: "Builder-Led Execution",    accent: "#38BDF8" },
     { value: "~0h",    label: "Useless Meetings",         accent: "#f59e0b" },
 ];
@@ -46,14 +46,14 @@ const facts = [
     {
         Icon: Zap,
         accent: "#38BDF8",
-        title: "Ruthless Sprint Velocity",
-        body: "Core, functional MVPs from architecture lock to a live production URL. No scope bloat, no enterprise theatre.",
+        title: "Fast, Focused Sprints",
+        body: "We agree the scope, then ship a working product to a live link in 72 hours. No padding, no surprises.",
     },
     {
         Icon: Layers,
         accent: "#0066ff",
-        title: "Scope-Driven Architecture",
-        body: "We deploy the most dominant, high-performance tech stack tailored precisely to your product's requirements and scaling needs.",
+        title: "The Right Tech for the Job",
+        body: "We pick the tools that fit your product and budget, usually Next.js, Supabase and React Native, so it is fast now and easy to grow later.",
     },
     {
         Icon: Activity,
@@ -65,19 +65,19 @@ const facts = [
         Icon: Cpu,
         accent: "#38BDF8",
         title: "Practical AI Integration",
-        body: "Claude, Gemini, and local models wired into real business logic. No AI hype - just measurable automation leverage.",
+        body: "Claude, Gemini and local models wired into real business tasks. No AI hype, just hours saved.",
     },
     {
         Icon: ShieldCheck,
         accent: "#10b981",
         title: "Direct Founder Access",
-        body: "No project managers or account executives in the loop. You communicate directly with the engineer building your system.",
+        body: "No project managers in the middle. You talk directly to the engineer building your product.",
     },
     {
         Icon: Code2,
         accent: "#0066ff",
         title: "Beyond the MVP",
-        body: "We don't just ship MVPs and vanish. When you're ready for full product scaling, we architect and develop the complete system in weeks, not months.",
+        body: "We don't ship an MVP and vanish. When you're ready to grow, we build out the full product in weeks, not months.",
     },
 ];
 
@@ -153,16 +153,16 @@ export default function SystemTelemetry() {
                         style={fontLabel}
                     >
                         <Terminal size={11} className="text-[var(--accent)]" />
-                        <span>[ ] Studio Telemetry</span>
+                        <span>How We Work</span>
                     </div>
 
                     <h2
                         className="text-[clamp(2rem,5.5vw,3.5rem)] font-extrabold text-zinc-50 tracking-tight leading-[1.08] mb-4"
                         style={fontHeadline}
                     >
-                        Operational reality.{" "}
+                        How we work.{" "}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--primary)] to-[var(--accent)]">
-                            No fluff. Just the facts.
+                            Plain and simple.
                         </span>
                     </h2>
 
@@ -170,7 +170,7 @@ export default function SystemTelemetry() {
                         className="text-zinc-400 text-sm sm:text-base md:text-lg max-w-xl mx-auto leading-relaxed"
                         style={fontBody}
                     >
-                        We don't sell bloated agency timelines. Here's exactly how we operate, build, and ship.
+                        No long agency timelines and no account managers. Here's exactly what working with us looks like.
                     </p>
                 </FadeUp>
 
@@ -317,18 +317,18 @@ export default function SystemTelemetry() {
                     ════════════════════════════════════════ */}
                 <FadeUp className="mt-12 sm:mt-16 text-center" delay={0.08}>
                     <Link
-                        href="/services#audit-form"
+                        href="/book"
                         className="group inline-flex items-center gap-3 px-7 sm:px-9 py-3.5 sm:py-4 rounded-xl bg-[var(--primary)] hover:bg-[#0055d4] active:scale-[0.98] text-white text-[11px] font-bold tracking-[0.15em] uppercase transition-all duration-300 shadow-md border border-white/5 hover:shadow-md border border-white/5"
                         style={fontLabel}
                     >
-                        <span>Initiate a System Build</span>
+                        <span>Book a Free Call</span>
                         <ArrowUpRight
                             size={15}
                             className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200"
                         />
                     </Link>
                     <p className="mt-4 text-zinc-600 text-[11px]" style={fontLabel}>
-                        No obligation. Free diagnostic within 48h.
+                        Free 20-minute call. Fixed price agreed before we start.
                     </p>
                 </FadeUp>
             </div>

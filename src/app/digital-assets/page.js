@@ -46,7 +46,7 @@ export const metadata = {
         images: ["/mr-squared-logo.png"],
     },
     alternates: {
-        canonical: "https://www.mr2labs.com/digital-assets",
+        canonical: "https://mr2labs.com/digital-assets",
     },
 };
 

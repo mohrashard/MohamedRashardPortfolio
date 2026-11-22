@@ -1,7 +1,7 @@
 // app/labs/ai-readiness/layout.js
 
 export const metadata = {
-    title: "AI Readiness Scorer | Enterprise Automation Diagnostic | Mr² Labs",
+    title: "AI Readiness Scorer | Enterprise Automation Diagnostic",
     description: "Calculate your exact AI automation potential. A free, production-grade diagnostic tool engineered by Mr² Labs to identify operational bottlenecks and calculate automation ROI.",
     keywords: [
         "AI Readiness Assessment",

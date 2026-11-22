@@ -45,7 +45,7 @@ const pillars = [
         accent: "#7c3aed",
         description:
             "We convert static interfaces into dynamic revenue engines. Implementing algorithmic sorting, predictive data regression, and automated database keep-alive systems to ensure continuous operational uptime.",
-        tags: ["Predictive Modeling", "PostgreSQL", "System Telemetry"],
+        tags: ["Predictive Modeling", "PostgreSQL", "Monitoring"],
     },
     {
         id: "sprint-velocity",

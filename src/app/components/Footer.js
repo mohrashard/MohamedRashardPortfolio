@@ -92,12 +92,13 @@ return (
                 </div>
 
                 {/* Massive Typography - Parallax Scroll Reveal */}
-                <motion.h1
+                <motion.p
+                    aria-hidden="true"
                     className="text-[18vw] lg:text-[230px] font-black tracking-tighter text-[#0A0A0A] text-center w-full whitespace-nowrap select-none"
                     style={{ ...fontHeadline, lineHeight: 0.75, translateY: wordmarkY }}
                 >
                     Mr² Labs
-                </motion.h1>
+                </motion.p>
             </div>
 
             {/* ── Bottom Content Section ── */}
@@ -179,6 +180,8 @@ return (
                             <Link href="/blog" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Blog</Link>
                             <Link href="/case-studies" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Case Studies</Link>
                             <Link href="/testimonials" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Testimonials</Link>
+                            <Link href="/pricing" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Pricing</Link>
+                            <Link href="/white-label" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>For Agencies</Link>
                             <Link href="/book/direct" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Book a Call</Link>
                         </div>
 

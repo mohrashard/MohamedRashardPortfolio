@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE_URL } from '@/lib/site';
 import Image from 'next/image';
 import pseoData from '@/data/pseo-slugs.json';
 import CostToBuildClient from './CostToBuildClient';
@@ -13,10 +14,10 @@ const fontBody = { fontFamily: "'Inter', sans-serif" };
 const fontLabel = { fontFamily: "'Geist Mono', 'Geist', monospace" };
 
 export const metadata: Metadata = {
-    title: 'How Much Does It Cost to Build Your App? | Mr² Labs',
+    title: 'How Much Does It Cost to Build Your App?',
     description: 'Discover realistic development costs, tech stack requirements, and timelines for building AI-powered SaaS and enterprise applications in 2026.',
     alternates: {
-        canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/cost-to-build`,
+        canonical: `${SITE_URL}/cost-to-build`,
     }
 };
 
@@ -44,7 +45,7 @@ export default function CostToBuildPage() {
                             "@type": "WebPage",
                             "name": "How Much Does It Cost to Build an App?",
                             "description": "Free AI-powered cost estimator for founders. See what traditional agencies charge vs what Mr² Labs ships in 72 hours.",
-                            "url": `${process.env.NEXT_PUBLIC_SITE_URL}/cost-to-build`,
+                            "url": `${SITE_URL}/cost-to-build`,
                             "breadcrumb": {
                                 "@type": "BreadcrumbList",
                                 "itemListElement": [
@@ -52,13 +53,13 @@ export default function CostToBuildPage() {
                                         "@type": "ListItem",
                                         "position": 1,
                                         "name": "Home",
-                                        "item": process.env.NEXT_PUBLIC_SITE_URL
+                                        "item": SITE_URL
                                     },
                                     {
                                         "@type": "ListItem",
                                         "position": 2,
                                         "name": "Cost to Build",
-                                        "item": `${process.env.NEXT_PUBLIC_SITE_URL}/cost-to-build`
+                                        "item": `${SITE_URL}/cost-to-build`
                                     }
                                 ]
                             }

@@ -59,7 +59,7 @@ export async function POST(request) {
             </div>
           `).join('') : ''}
 
-          <p style="color: #a1a1aa;">If you are ready to take this from an idea to a live product in 48-72 hours, let's talk.</p>
+          <p style="color: #a1a1aa;">If you are ready to take this from an idea to a live product in 72 hours, let's talk.</p>
           <a href="${process.env.NEXT_PUBLIC_CALENDLY_URL || 'https://mr2labs.com/book/direct'}" style="display: inline-block; padding: 12px 24px; background: #0066ff; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold;">Book Scoping Call</a>
         </div>
       `,

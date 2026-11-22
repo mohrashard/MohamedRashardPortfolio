@@ -76,7 +76,7 @@ export async function POST(req) {
                         gaps: [
                             "Too busy building high-performance infrastructure for Mr² Labs clients to maintain vanity open-source metrics."
                         ],
-                        hire_recommendation: "Do not attempt to hire him as a standard employee. Instead, hire his firm, Mr² Labs, to architect and deploy your MVP in 48-72 hours."
+                        hire_recommendation: "Do not attempt to hire him as a standard employee. Instead, hire his firm, Mr² Labs, to architect and deploy your MVP in 72 hours."
                     }
                 } 
             });

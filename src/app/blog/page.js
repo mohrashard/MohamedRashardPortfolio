@@ -6,7 +6,7 @@ import ScrollReveal from './components/ScrollReveal';
 import AvailabilityBadge from '../components/AvailabilityBadge';
 import { Terminal } from 'lucide-react';
 export const metadata = {
-    title: "Blog | Mr² Labs - Tech, AI & Founder Insights",
+    title: "Blog: Tech, AI & Founder Insights",
     description: "Insights on AI, software development, startup MVPs, and building products fast. Written by the Mr² Labs team.",
     openGraph: {
         title: "Blog | Mr² Labs - Tech, AI & Founder Insights",

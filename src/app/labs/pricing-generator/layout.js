@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "SaaS Pricing Page Generator & Strategy | Mr² Labs",
+    title: "SaaS Pricing Page Generator & Strategy",
     description: "Generate highly-optimized SaaS pricing tiers, feature lists, and conversion copy. An AI-powered monetization tool engineered by Mr² Labs.",
     keywords: [
         "SaaS Pricing Generator",

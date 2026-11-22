@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Free AI Prompt Library for Developers & Founders | Mr² Labs",
+  title: "Free AI Prompt Library for Developers & Founders",
   description: "100+ free, copy-paste AI prompts for Next.js development, workflow automation, lead generation, and growth marketing. Curated by Mr² Labs engineers.",
   keywords: [
     "free AI prompt library",

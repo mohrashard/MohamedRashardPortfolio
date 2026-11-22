@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE_URL } from '@/lib/site';
 import { notFound } from 'next/navigation';
 import pseoData from '@/data/pseo-slugs.json';
 import EstimatorForm from '../components/EstimatorForm';
@@ -26,15 +27,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
     // Format clean, non-truncated titles under 60 characters
     const cleanTitle = project.h1Title.length > 45
-        ? `${project.h1Title.replace('Cost to Build a ', '').replace('Cost to Build an ', '').slice(0, 44)} | Mr² Labs`
-        : `${project.h1Title} | Mr² Labs`;
+        ? `${project.h1Title.replace('Cost to Build a ', '').replace('Cost to Build an ', '').slice(0, 44)}`
+        : project.h1Title;
 
     return {
         title: cleanTitle,
         description: `${project.seoDescription} Calculate dev costs & 72-hour MVP architecture.`,
         alternates: {
-            canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/cost-to-build/${project.slug}`,
-        }
+            canonical: `${SITE_URL}/cost-to-build/${project.slug}`,
+        },
+        // City/country landing pages are thin doorway-style pages; keep them reachable but out of the index.
+        ...(project.location && { robots: { index: false, follow: true } }),
     };
 }
 
@@ -75,7 +78,7 @@ export default async function CostToBuildSlugPage({ params }: { params: Promise<
                                     "priceValidUntil": "2027-12-31",
                                     "availability": "https://schema.org/InStock",
                                     "description": project.mr2LabsHook,
-                                    "url": `${process.env.NEXT_PUBLIC_SITE_URL}/cost-to-build/${project.slug}`
+                                    "url": `${SITE_URL}/cost-to-build/${project.slug}`
                                 }
                             },
                             {
@@ -85,13 +88,13 @@ export default async function CostToBuildSlugPage({ params }: { params: Promise<
                                 "provider": {
                                     "@type": "Person",
                                     "name": "Mohamed Rashard",
-                                    "url": process.env.NEXT_PUBLIC_SITE_URL
+                                    "url": SITE_URL
                                 },
                                 "areaServed": "Worldwide",
                                 "offers": {
                                     "@type": "Offer",
                                     "description": project.mr2LabsHook,
-                                    "url": `${process.env.NEXT_PUBLIC_SITE_URL}/cost-to-build/${project.slug}`
+                                    "url": `${SITE_URL}/cost-to-build/${project.slug}`
                                 }
                             },
                             {
@@ -132,19 +135,19 @@ export default async function CostToBuildSlugPage({ params }: { params: Promise<
                                         "@type": "ListItem",
                                         "position": 1,
                                         "name": "Home",
-                                        "item": process.env.NEXT_PUBLIC_SITE_URL
+                                        "item": SITE_URL
                                     },
                                     {
                                         "@type": "ListItem",
                                         "position": 2,
                                         "name": "Cost to Build",
-                                        "item": `${process.env.NEXT_PUBLIC_SITE_URL}/cost-to-build`
+                                        "item": `${SITE_URL}/cost-to-build`
                                     },
                                     {
                                         "@type": "ListItem",
                                         "position": 3,
                                         "name": project.h1Title,
-                                        "item": `${process.env.NEXT_PUBLIC_SITE_URL}/cost-to-build/${project.slug}`
+                                        "item": `${SITE_URL}/cost-to-build/${project.slug}`
                                     }
                                 ]
                             }

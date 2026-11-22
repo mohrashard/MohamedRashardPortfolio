@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "Website SEO & Technical Audit | Mr² Labs",
+    title: "Website SEO & Technical Audit",
     description: "Deep technical analysis of metadata, tags, and indexing configurations. Ping any live URL for real-time SEO grading and optimization strategies.",
     keywords: [
         "SEO Audit Tool",

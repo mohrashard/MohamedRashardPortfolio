@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "Fundraising Readiness Scorecard | Startup Diagnostic | Mr² Labs",
+    title: "Fundraising Readiness Scorecard | Startup Diagnostic",
     description: "Calculate your startup's exact fundraising readiness score. Find out if you are ready to pitch VC and Angel investors based on traction, team, and market data.",
     keywords: [
         "Fundraising Readiness Calculator",

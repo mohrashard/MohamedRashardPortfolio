@@ -92,7 +92,7 @@ export async function POST(request) {
                       </div>
 
                       <p style="color: #a1a1aa; font-size: 16px; line-height: 1.6; margin-bottom: 32px;">
-                        If you need this exact architecture engineered for your startup, let's discuss how we can deploy these systems in 48-72 hours.
+                        If you need this exact architecture engineered for your startup, let's discuss how we can deploy these systems in 72 hours.
                       </p>
 
                       <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.1); margin-bottom: 32px;">

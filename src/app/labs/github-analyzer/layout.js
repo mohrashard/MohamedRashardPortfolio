@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "GitHub Developer Profile Analyzer | Mr² Labs",
+    title: "GitHub Developer Profile Analyzer",
     description: "Evaluate software engineers instantly. Enter a GitHub username to calculate developer scores, code consistency, and technical hiring readiness.",
     keywords: [
         "GitHub Profile Analyzer",

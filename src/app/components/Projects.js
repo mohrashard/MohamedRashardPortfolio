@@ -17,82 +17,87 @@ const fontLabel = { fontFamily: "'Geist Mono', 'Geist', monospace" };
 
 const cases = [
     {
-        id: "ignite-ed",
+        id: "knight-graphics",
         num: "01",
-        label: "EdTech Infrastructure",
-        accent: "#0066ff", // Primary Blue
-        title: "Ignite Ed",
-        tagline: "Trilingual AI education ecosystem for Sri Lankan students.",
-        description: "Partnered with a top Sri Lankan creator to engineer a production-ready educational platform. We architected the administrative data-entry panel in 48 hours and built a React Native mobile application powered by Gemini to natively support Sinhala, Tamil, and English.",
-        metric: "48h",
-        metricLabel: "Admin Architecture",
-        result: "Production-Ready (Pending Launch)",
-        stack: ["React Native", "Next.js", "Gemini API", "Supabase"]
+        label: "Client // Creative Studio",
+        accent: "#ef4444",
+        title: "Knight Graphics",
+        tagline: "A fast, animated studio website for a Colombo creative agency.",
+        description: "We designed and built the Knight Graphics website end to end: portfolio, services, blog, inquiry flow and WhatsApp contact, with smooth GSAP and 3D motion. They have since become our white-label partner.",
+        metric: "~2 wks",
+        metricLabel: "Kickoff to Launch",
+        result: "Live at knightgraphics.io",
+        stack: ["Next.js", "GSAP", "Three.js", "Tailwind CSS"],
+        href: "/case-studies/knight-graphics"
     },
     {
-        id: "bizfinder",
+        id: "white-label-ecommerce",
         num: "02",
-        label: "Internal System // Automation",
-        accent: "#38bdf8", // Accent Cyan
-        title: "BizFinder AI",
-        tagline: "Zero-touch automated prospecting pipeline for design agencies.",
-        description: "An intelligent lead generation engine engineered in-house to automate manual B2B prospecting. Architected entirely without a database for high-speed execution, utilizing Gemini to autonomously discover, qualify, and route high-intent leads.",
-        metric: "Stateless",
-        metricLabel: "Database-Free Architecture",
-        result: "Zero Manual Prospecting",
-        stack: ["Next.js", "Gemini API", "Tailwind CSS"]
+        label: "White-Label // E-commerce",
+        accent: "#10b981",
+        title: "Halal Grocery Store",
+        tagline: "An online grocery store with Stripe checkout and a full admin panel.",
+        description: "Built for a Knight Graphics client. Shoppers browse, add to cart and pay by card through Stripe. The owner manages products, orders, customers, coupons, promo banners and wholesale inquiries from one dashboard.",
+        metric: "Stripe",
+        metricLabel: "Payments & Webhooks",
+        result: "Delivered white-label",
+        stack: ["Next.js", "Supabase", "Stripe"],
+        href: "/case-studies/knight-graphics#white-label"
+    },
+    {
+        id: "white-label-travel",
+        num: "03",
+        label: "White-Label // Travel",
+        accent: "#38bdf8",
+        title: "Tour Booking Platform",
+        tagline: "A booking website and admin system for a Sri Lankan tour operator.",
+        description: "Built for a Knight Graphics client. Travellers explore tours, destinations, experiences and vehicles, then book and pay online in their own currency. The team runs everything from an 8-module admin panel.",
+        metric: "8",
+        metricLabel: "Admin Modules",
+        result: "Delivered white-label",
+        stack: ["Next.js", "Supabase", "PayHere"],
+        href: "/case-studies/knight-graphics#white-label"
+    },
+    {
+        id: "ignite-ed",
+        num: "04",
+        label: "Client // EdTech",
+        accent: "#0066ff",
+        title: "Ignite Ed",
+        tagline: "A trilingual AI learning app for Sri Lankan students.",
+        description: "Built with a well-known Sri Lankan education creator. We shipped the admin panel in 48 hours, then a React Native app powered by Gemini that works in Sinhala, Tamil and English.",
+        metric: "48h",
+        metricLabel: "Admin Panel Built",
+        result: "Built, launching soon",
+        stack: ["React Native", "Next.js", "Gemini API", "Supabase"],
+        href: "/case-studies/ignite-ed"
     },
     {
         id: "grabme",
-        num: "03",
-        label: "Marketplace // PWA",
-        accent: "#10b981", // Emerald/Success
-        title: "GrabMe",
-        tagline: "Sri Lanka's premiere local home services marketplace.",
-        description: "Went from raw concept to a fully secured, live Progressive Web App architecture in under 48 hours. Built as a proprietary Mr² Labs platform to validate the local service-matching market with zero agency bloat.",
-        metric: "< 48h",
-        metricLabel: "Concept to Live URL",
-        result: "MVP Production Deployment",
-        stack: ["Next.js", "Supabase", "Tailwind CSS"]
-    },
-    {
-        id: "bypass",
-        num: "04",
-        label: "Open Source // Pipeline",
-        accent: "#f59e0b", // Amber/Warning
-        title: "Bypass",
-        tagline: "Local AI video editing automation for system marketing.",
-        description: "An internal, open-source automation tool built exclusively to handle the heavy lifting of content creation. It runs automated workflows to scale Mr² Labs product marketing without the overhead of recurring SaaS subscriptions.",
-        metric: "Local",
-        metricLabel: "Execution Environment",
-        result: "Zero External SaaS Costs",
-        stack: ["Python", "Local AI", "Video Automation"]
-    },
-    {
-        id: "sonic-portal",
         num: "05",
-        label: "Open Source // Audio Studio",
-        accent: "#8b5cf6", // Violet
-        title: "Sonic Portal",
-        tagline: "Zero-cost local AI audio production and enhancement studio.",
-        description: "A custom, offline desktop setup engineered to process high-fidelity TTS, voice enhancement, and audio workflows entirely on local hardware. Eliminates reliance on external cloud processing and subscription bottlenecks.",
-        metric: "100%",
-        metricLabel: "Local Hardware Processing",
-        result: "Zero Latency Workflows",
-        stack: ["Python", "Local Models", "Audio Pipelines"]
+        label: "Our Product // Marketplace",
+        accent: "#f59e0b",
+        title: "GrabMe",
+        tagline: "A home-services marketplace for Sri Lanka, built in-house.",
+        description: "Our own product. Customers find electricians, plumbers and other technicians without signing up, and workers pay a flat subscription instead of per-job commissions. Concept to live app in under 48 hours.",
+        metric: "< 48h",
+        metricLabel: "Concept to Live App",
+        result: "Live MVP",
+        stack: ["Next.js", "Supabase", "PWA"],
+        href: "/case-studies/grabme"
     },
     {
-        id: "alt-cut",
+        id: "bizfinder",
         num: "06",
-        label: "Open Source // In-Dev",
-        accent: "#ef4444", // Red/Active
-        title: "Alt Cut",
-        tagline: "The 'Cursor' for video editors. AI-native timeline replacement.",
-        description: "Currently under active development to replace legacy, subscription-heavy tools like CapCut. Alt Cut is being engineered as an AI-powered, context-aware video editing platform designed for extreme speed and precision.",
-        metric: "Alpha",
-        metricLabel: "System Status",
-        result: "Active Engineering Phase",
-        stack: ["Next.js", "Local AI", "Video Engineering"]
+        label: "Internal Tool // AI Automation",
+        accent: "#8b5cf6",
+        title: "BizFinder AI",
+        tagline: "An AI tool that finds and qualifies B2B leads automatically.",
+        description: "Built in-house to replace manual prospecting. It uses Gemini to find businesses, check if they are a good fit and hand over qualified leads, with no database to maintain.",
+        metric: "0",
+        metricLabel: "Manual Research Hours",
+        result: "In daily use",
+        stack: ["Next.js", "Gemini API"]
     }
 ];
 
@@ -147,11 +152,11 @@ function CardInner({ c }) {
                         </div>
                     </div>
                     <Link
-                        href="/services#audit-form"
+                        href={c.href || "/book"}
                         className="group/cta flex items-center justify-between w-full p-3 rounded-xl bg-white/[0.03] border border-white/[0.06] hover:bg-white/[0.07] hover:border-white/[0.12] active:scale-[0.98] transition-all duration-200"
                     >
                         <span className="text-[10px] uppercase font-bold tracking-[0.18em] text-white/60 group-hover/cta:text-white transition-colors duration-200" style={fontLabel}>
-                            Build Similar System
+                            {c.href ? "Read the Case Study" : "Build Something Similar"}
                         </span>
                         <ArrowUpRight size={13} className="text-white/30 group-hover/cta:text-white transition-all duration-200" />
                     </Link>
@@ -195,16 +200,16 @@ const DesktopCTA = React.forwardRef(function DesktopCTA(_, ref) {
             />
             <div className="relative z-10 flex flex-col items-center gap-5">
                 <p className="text-[10px] tracking-[0.3em] uppercase text-[var(--primary)] font-bold" style={fontLabel}>Ready to build?</p>
-                <h3 className="text-3xl font-extrabold text-white tracking-tight" style={fontHeadline}>Your system could be next.</h3>
+                <h3 className="text-3xl font-extrabold text-white tracking-tight" style={fontHeadline}>Your project could be next.</h3>
                 <p className="text-sm text-zinc-400 leading-relaxed max-w-[260px]" style={fontBody}>
-                    Tell us your problem. We&rsquo;ll deliver a technical teardown in 48 hours.
+                    Tell us what you want to build. Get a fixed price and a plan on a free 20-minute call.
                 </p>
                 <Link
-                    href="/services#audit-form"
+                    href="/book"
                     className="inline-flex items-center gap-2 px-6 py-3.5 bg-[var(--primary)] hover:bg-[#0055d4] text-white text-[11px] font-bold tracking-[0.15em] uppercase rounded-xl transition-all duration-300 shadow-md border border-white/5 hover:shadow-md border border-white/5 hover:-translate-y-0.5 active:scale-[0.98]"
                     style={fontLabel}
                 >
-                    Initiate System Audit <ArrowUpRight size={14} />
+                    Book a Free Call <ArrowUpRight size={14} />
                 </Link>
             </div>
         </div>
@@ -334,16 +339,16 @@ function MobileCarousel({ allCases }) {
                             />
                             <div className="relative z-10 flex flex-col items-center gap-4">
                                 <p className="text-[10px] tracking-[0.3em] uppercase text-[var(--primary)] font-bold" style={fontLabel}>Ready to build?</p>
-                                <h3 className="text-2xl font-extrabold text-white tracking-tight" style={fontHeadline}>Your system could be next.</h3>
+                                <h3 className="text-2xl font-extrabold text-white tracking-tight" style={fontHeadline}>Your project could be next.</h3>
                                 <p className="text-sm text-zinc-400 leading-relaxed" style={fontBody}>
-                                    Tell us your problem. We&rsquo;ll deliver a technical teardown in 48 hours.
+                                    Tell us what you want to build. Get a fixed price and a plan on a free 20-minute call.
                                 </p>
                                 <Link
-                                    href="/services#audit-form"
+                                    href="/book"
                                     className="inline-flex items-center gap-2 px-6 py-3.5 bg-[var(--primary)] text-white text-[11px] font-bold tracking-[0.15em] uppercase rounded-xl shadow-md border border-white/5 active:scale-95 transition-transform"
                                     style={fontLabel}
                                 >
-                                    Initiate System Audit <ArrowUpRight size={13} />
+                                    Book a Free Call <ArrowUpRight size={13} />
                                 </Link>
                             </div>
                         </div>
@@ -487,13 +492,13 @@ export default function Projects() {
                 <FadeUp>
                     <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.04] text-[10px] tracking-[0.25em] uppercase font-semibold text-zinc-400 mb-5" style={fontLabel}>
                         <span className="w-1 h-1 rounded-full bg-emerald-400 animate-pulse" />
-                        Systems Ledger
+                        Our Work
                     </div>
                 </FadeUp>
                 <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
                     <FadeUp delay={0.05}>
                         <h2 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold text-zinc-50 tracking-tight leading-[1.05] max-w-3xl" style={fontHeadline}>
-                            Systems we&rsquo;ve engineered.{" "}
+                            Projects we&rsquo;ve shipped.{" "}
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--primary)] via-[var(--accent)] to-zinc-300">
                                 Results that speak.
                             </span>
@@ -501,7 +506,7 @@ export default function Projects() {
                     </FadeUp>
                     <FadeUp delay={0.1} className="lg:pb-1">
                         <p className="text-zinc-500 text-sm leading-relaxed max-w-sm lg:text-right" style={fontBody}>
-                            Real problems. Real engineering.{" "}
+                            Client builds, white-label work and our own products.{" "}
                             <span className="lg:hidden">Swipe to explore each build.</span>
                             <span className="hidden lg:inline">Scroll to step through each build.</span>
                         </p>

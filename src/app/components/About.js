@@ -95,12 +95,12 @@ const milestones = [
     {
         date: "2026 →",
         badge: "Active Operations",
-        title: "Global Systems Deployment",
-        body: "Architecting high-ticket AI tools, SaaS platforms, and intelligent automation for enterprises across the US, UK, Canada, and Australia.",
+        title: "Client & Partner Work",
+        body: "Building websites, MVPs and AI tools for founders, plus white-label platforms for agency partners like Knight Graphics.",
         accent: true,
     },
     {
-        date: "2026",
+        date: "Dec 2025",
         badge: "Genesis",
         title: "Mr² Labs Founded",
         body: "Established as a rapid AI & software labs with a singular focus: shipping production-ready systems in 72 hours with zero corporate bloat.",
@@ -429,21 +429,21 @@ export default function About() {
                                 <div className="flex items-center gap-2">
                                     <Award size={15} className="text-[var(--accent)] shrink-0" />
                                     <span className="text-xs font-bold text-zinc-300 tracking-wider uppercase" style={fontLabel}>
-                                        Engineering Diagnostics
+                                        Free Call
                                     </span>
                                 </div>
                                 <p className="text-zinc-400 text-sm leading-relaxed" style={fontBody}>
-                                    Unsure if your infrastructure is scalable? Our architects will run a full diagnostic on
-                                    your current software and deliver a technical teardown video within 48 hours.{" "}
-                                    <strong className="text-zinc-200">Zero cost. Zero obligations.</strong>
+                                    Not sure what you need yet? Book a free 20-minute call. You&rsquo;ll leave with a clear
+                                    plan and a fixed price.{" "}
+                                    <strong className="text-zinc-200">No cost. No obligation.</strong>
                                 </p>
                             </div>
                             <Link
-                                href="/services#audit-form"
+                                href="/book"
                                 className="inline-flex items-center justify-center gap-2 w-full px-7 py-3.5 bg-[var(--primary)] hover:bg-[#0055d4] active:scale-[0.98] text-white text-[11px] font-bold tracking-[0.15em] uppercase rounded-xl transition-all duration-300 shadow-md border border-white/5 hover:shadow-md border border-white/5"
                                 style={fontLabel}
                             >
-                                <span>Initiate System Audit</span>
+                                <span>Book a Free Call</span>
                                 <ArrowUpRight size={14} />
                             </Link>
                         </div>

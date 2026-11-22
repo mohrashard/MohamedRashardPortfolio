@@ -82,7 +82,7 @@ export default function DifferenceSection() {
                             {/* Feature list */}
                             <ul className="space-y-3.5 text-sm">
                                 {[
-                                    { icon: <Zap size={15} />, text: "Production-ready MVPs shipped in 48-72 hours.", color: "text-[var(--accent)] border-[var(--accent)]/20 bg-[var(--accent)]/8" },
+                                    { icon: <Zap size={15} />, text: "Production-ready MVPs shipped in 72 hours.", color: "text-[var(--accent)] border-[var(--accent)]/20 bg-[var(--accent)]/8" },
                                     { icon: <Cpu size={15} />, text: "AI-native infrastructure via Gemini and local models.", color: "text-[var(--primary)] border-[var(--primary)]/20 bg-[var(--primary)]/8" },
                                     { icon: <ShieldCheck size={15} />, text: "Direct founder-level engineering. Zero middlemen.", color: "text-emerald-400 border-emerald-500/20 bg-emerald-500/8" },
                                     { icon: <Layers size={15} />, text: "Fixed-scope architecture with zero hidden overhead.", color: "text-zinc-300 border-white/10 bg-white/4" },
@@ -121,7 +121,7 @@ export default function DifferenceSection() {
                                 style={fontLabel}
                             >
                                 <Clock size={14} className="text-[var(--primary)]" />
-                                <span>[ ] Sprint Telemetry</span>
+                                <span>[ ] How a Sprint Runs</span>
                             </div>
 
                             {/* Timeline */}
@@ -135,7 +135,7 @@ export default function DifferenceSection() {
 
                                 {[
                                     { phase: "T-00h", label: "Architecture Lock", desc: "Scope frozen, cloud infrastructure spin-up begins immediately.", active: true },
-                                    { phase: "T-48h", label: "Production Deployment", desc: "Core system deployed to a live, secure URL. Ready for testing.", active: true },
+                                    { phase: "T-72h", label: "Production Deployment", desc: "Core system deployed to a live, secure URL. Ready for testing.", active: true },
                                     { phase: "W-02+", label: "System Scaling", desc: "Feature expansion, UI polish, and complex AI workflow integration.", active: false },
                                     { phase: "Ongoing", label: "Infrastructure Ops", desc: "Continuous telemetry, server maintenance, and scale operations.", active: false },
                                 ].map((item, i) => (

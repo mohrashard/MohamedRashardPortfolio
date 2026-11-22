@@ -38,9 +38,9 @@ export default function Navbar({ position = "fixed" }) {
     const navLinks = [
         { name: "Home", href: "/" },
         { name: "Services", href: "/services" },
-        { name: "Labs", href: "/labs" },
+        { name: "Pricing", href: "/pricing" },
         { name: "Case Studies", href: "/case-studies" },
-        { name: "Testimonials", href: "/testimonials" },
+        { name: "For Agencies", href: "/white-label" },
         { name: "Blog", href: "/blog" },
     ];
 
@@ -80,11 +80,11 @@ export default function Navbar({ position = "fixed" }) {
                 {/* Desktop Right CTA */}
                 <div className="hidden md:flex items-center">
                     <Link
-                        href="/services#audit-form"
+                        href="/book"
                         className="px-6 py-2.5 rounded-full text-[13px] font-extrabold text-white bg-[#0055FF] hover:bg-[#0044CC] transition-all duration-300 shadow-md border border-white/5 hover:shadow-md border border-white/5 hover:-translate-y-0.5 active:translate-y-0"
                         style={fontHeadline}
                     >
-                        Request Audit
+                        Book a Call
                     </Link>
                 </div>
 
@@ -123,12 +123,12 @@ export default function Navbar({ position = "fixed" }) {
                     })}
                     <div className="w-full h-px bg-white/[0.05] my-2"></div>
                     <Link
-                        href="/services#audit-form"
+                        href="/book"
                         onClick={() => setIsMenuOpen(false)}
                         className="text-center p-4 rounded-2xl text-sm font-extrabold text-white bg-[#0055FF] shadow-md border border-white/5"
                         style={fontHeadline}
                     >
-                        Request Audit
+                        Book a Call
                     </Link>
                 </div>
             </div>

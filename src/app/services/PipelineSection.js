@@ -24,8 +24,8 @@ const steps = [
     },
     {
         step: "03",
-        title: "48-Hour Production Deployment",
-        desc: "We bypass corporate lag. Core business logic, UI, and database schemas are engineered and deployed to a live, secured URL within 48 to 72 hours.",
+        title: "72-Hour Production Deployment",
+        desc: "We bypass corporate lag. Core business logic, UI, and database schemas are engineered and deployed to a live, secured URL within 72 hours.",
         icon: <Zap size={18} />,
         accent: "var(--accent)",
         featured: true,
@@ -198,7 +198,7 @@ export default function PipelineSection() {
                 <div className="mb-16">
                     <div className="inline-flex items-center gap-2 px-3 py-1.5 mb-6 rounded border border-white/[0.08] bg-white/[0.02] text-zinc-400 text-[10px] font-bold uppercase tracking-[0.2em]" style={fontLabel}>
                         <Workflow size={14} className="text-[var(--primary)]" />
-                        <span>[ ] Execution Protocol</span>
+                        <span>[ ] Our Process</span>
                     </div>
                     <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
                         <h2

@@ -10,7 +10,7 @@ const fontLabel = { fontFamily: "'Geist Mono', 'Geist', monospace" };
 export default function FaqSection() {
     const faqs = [
         {
-            q: "Can you actually deploy an MVP in 48-72 hours?",
+            q: "Can you actually deploy an MVP in 72 hours?",
             a: "Yes. We bypass standard agency lag by utilizing a strict, highly-optimized core stack (Next.js & Supabase). We architect and deploy the core business logic and database schema to a live URL within 72 hours. Advanced feature scaling follows in subsequent sprints."
         },
         {

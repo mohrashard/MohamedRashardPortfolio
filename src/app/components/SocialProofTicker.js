@@ -10,8 +10,9 @@ export default function SocialProofTicker() {
     const items = [
         "Ignite Ed: AI-powered education ecosystem & production admin panel built in 48 hours",
         "BizFinder AI: Zero-touch automated prospecting deployed for design agencies",
-        "GrabMe: Sri Lanka's premiere home services marketplace MVP shipped in <48h",
-        "48-Hour Architectures. Not a claim. An engineered track record.",
+        "GrabMe: home services marketplace MVP shipped in under 48h",
+        "Knight Graphics: studio website + white-label e-commerce and booking platforms",
+        "72-Hour MVPs. Not a claim. An engineered track record.",
     ];
 
     // Array repeated to ensure a seamless infinite scrolling loop

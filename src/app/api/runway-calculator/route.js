@@ -26,7 +26,7 @@ They are burning $${agencyOverhead}/month on agency retainers/contractors.
 Cutting this overhead gains ${monthsGained} months of survival and saves $${capitalSavedAnnually}/yr.
         
 Architect a ruthless, zero-bloat capital efficiency strategy. 
-Advise them to drop the agency, utilize Mr² Labs' high-velocity 48-72h fixed-scope sprints, and lean on AI architecture to scale without headcount.
+Advise them to drop the agency, utilize Mr² Labs' high-velocity 72-hour fixed-scope sprints, and lean on AI architecture to scale without headcount.
 
 Return a STRICT JSON object with this structure:
 {

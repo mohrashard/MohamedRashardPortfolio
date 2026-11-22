@@ -72,7 +72,7 @@ export default function Contact() {
                         
                         {/* Audit Card */}
                         <a 
-                            href="/services#audit-form"
+                            href="/book"
                             className="flex flex-col items-center justify-center gap-4 bg-[var(--primary)]/10 hover:bg-[var(--primary)]/20 border border-[var(--primary)]/30 hover:border-[var(--primary)]/60 rounded-xl px-6 py-10 transition-all duration-300 group relative overflow-hidden"
                         >
                             <div suppressHydrationWarning className="absolute inset-0 bg-gradient-to-br from-[var(--primary)]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -80,8 +80,8 @@ export default function Contact() {
                                 <Search size={24} />
                             </div>
                             <div className="relative z-10 text-center mt-2">
-                                <h4 className="text-[15px] font-bold text-white mb-1 tracking-tight" style={fontHeadline}>System Audit</h4>
-                                <p className="text-[13px] text-[var(--primary)] font-medium" style={fontBody}>Free technical teardown</p>
+                                <h4 className="text-[15px] font-bold text-white mb-1 tracking-tight" style={fontHeadline}>Book a Free Call</h4>
+                                <p className="text-[13px] text-[var(--primary)] font-medium" style={fontBody}>20-minute video call</p>
                             </div>
                         </a>
 

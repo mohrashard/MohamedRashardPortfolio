@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "Startup Runway Calculator | Burn Rate & Capital Analysis | Mr² Labs",
+    title: "Startup Runway Calculator | Burn Rate & Capital Analysis",
     description: "Calculate your startup's exact runway. See how much capital and survival time you gain by eliminating agency overhead and bloated development retainers.",
     keywords: [
         "Startup Runway Calculator",

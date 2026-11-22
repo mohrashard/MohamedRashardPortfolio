@@ -94,7 +94,7 @@ export async function POST(request) {
                       </div>
 
                       <p style="color: #a1a1aa; font-size: 16px; line-height: 1.6; margin-bottom: 32px;">
-                        When you are ready to cut operational bloat by up to 80%, let's discuss how we can deploy these exact systems into your business in 48-72 hours.
+                        When you are ready to cut operational bloat by up to 80%, let's discuss how we can deploy these exact systems into your business in 72 hours.
                       </p>
 
                       <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.1); margin-bottom: 32px;">

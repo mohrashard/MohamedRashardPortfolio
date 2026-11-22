@@ -1,7 +1,7 @@
 // app/labs/stack-picker/layout.js
 
 export const metadata = {
-    title: "Tech Stack Recommender | MVP Architecture Blueprint | Mr² Labs",
+    title: "Tech Stack Recommender | MVP Architecture Blueprint",
     description: "Discover the perfect technology stack for your MVP. A free architectural diagnostic tool engineered by Mr² Labs for founders and startups.",
     keywords: [
         "Tech Stack Recommender",

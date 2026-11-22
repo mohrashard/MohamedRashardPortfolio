@@ -1,4 +1,5 @@
 import React from 'react';
+import { knightGraphicsTestimonial } from '@/lib/partners';
 import Link from 'next/link';
 import Navbar from '../components/Navbar';
 import ScrollObserver from '../services/ScrollObserver';
@@ -7,11 +8,11 @@ import AvailabilityBadge from '../components/AvailabilityBadge';
 import { Play, ArrowRight, Linkedin, Instagram, Plus } from 'lucide-react';
 
 export const metadata = {
-    title: "Testimonials | Mr² Labs - Real Founders, Real Results",
-    description: "Hear from founders who worked with Mr² Labs. Platform delivered in 48 hours. See what clients say.",
+    title: "Testimonials: Real Founders, Real Results",
+    description: "Hear from founders who worked with Mr² Labs. Founders and agency partners on working with us. See what clients say.",
     openGraph: {
         title: "Testimonials | Mr² Labs - Real Founders, Real Results",
-        description: "Hear from founders who worked with Mr² Labs. Platform delivered in 48 hours. See what clients say.",
+        description: "Hear from founders who worked with Mr² Labs. Founders and agency partners on working with us. See what clients say.",
         url: "https://mr2labs.com/testimonials",
         siteName: "Mr² Labs",
         images: [
@@ -28,7 +29,7 @@ export const metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Testimonials | Mr² Labs - Real Founders, Real Results",
-        description: "Hear from founders who worked with Mr² Labs. Platform delivered in 48 hours. See what clients say.",
+        description: "Hear from founders who worked with Mr² Labs. Founders and agency partners on working with us. See what clients say.",
         images: ["https://mr2labs.com/og/testimonials.png"],
         creator: "@mr2labs",
     },
@@ -211,6 +212,28 @@ export default function TestimonialsPage() {
                 {/* Testimonial Cards */}
                 <div className="w-full flex flex-col gap-6 mb-24">
                     
+                    {/* Knight Graphics Card */}
+                    <div className="bg-[#0A0A0A]/60 backdrop-blur-md border border-white/[0.06] rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row gap-6 relative group hover:border-[var(--primary)]/30 transition-all duration-500" data-animate="slide-up">
+                        <div className="absolute left-6 top-6 sm:left-8 sm:top-8 text-[var(--accent)] text-5xl leading-none opacity-40 font-serif font-black">&ldquo;</div>
+                        <div className="w-20 h-20 shrink-0 mt-8 sm:mt-0 z-10">
+                            <img src={knightGraphicsTestimonial.photo} alt={knightGraphicsTestimonial.name} className="w-full h-full object-cover object-top rounded-full border border-white/10" />
+                        </div>
+                        <div className="flex-1 flex flex-col justify-center relative z-10 mt-2 sm:mt-0 pt-6 sm:pt-0">
+                            <p className="text-zinc-300 text-[15px] sm:text-[17px] leading-relaxed mb-6 font-['Inter',sans-serif]">
+                                {knightGraphicsTestimonial.quote}
+                            </p>
+                            <div className="flex justify-between items-end mt-auto gap-4">
+                                <div>
+                                    <h4 className="text-white font-bold text-[15px]">{knightGraphicsTestimonial.name}</h4>
+                                    <p className="text-zinc-500 text-xs mt-0.5 tracking-wide">{knightGraphicsTestimonial.role}</p>
+                                </div>
+                                <Link href="/case-studies/knight-graphics" className="inline-flex items-center gap-2 text-[var(--primary)] text-xs font-bold tracking-widest uppercase hover:text-[var(--accent)] transition-colors shrink-0">
+                                    Case Study <ArrowRight className="w-3.5 h-3.5" />
+                                </Link>
+                            </div>
+                        </div>
+                    </div>
+
                     {/* Ahmed Card */}
                     <div className="bg-[#0A0A0A]/60 backdrop-blur-md border border-white/[0.06] rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row gap-6 relative group hover:border-[var(--primary)]/30 transition-all duration-500 hover:shadow-md border border-white/5" data-animate="slide-up" data-delay="1">
                         <div className="absolute left-6 top-6 sm:left-8 sm:top-8 text-[var(--accent)] text-5xl leading-none opacity-40 font-serif font-black">&ldquo;</div>
@@ -265,13 +288,13 @@ export default function TestimonialsPage() {
                     </div>
 
                     {/* Placeholder Card */}
-                    <Link href="/services#audit-form" className="bg-[#050505] border border-dashed border-zinc-800 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-center gap-5 group hover:border-[var(--primary)]/50 transition-all duration-300 hover:bg-[var(--primary)]/[0.02]" data-animate="slide-up" data-delay="3">
+                    <Link href="/book" className="bg-[#050505] border border-dashed border-zinc-800 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-center gap-5 group hover:border-[var(--primary)]/50 transition-all duration-300 hover:bg-[var(--primary)]/[0.02]" data-animate="slide-up" data-delay="3">
                         <div className="w-14 h-14 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 group-hover:border-[var(--primary)]/30">
                             <Plus className="w-5 h-5 text-zinc-600 group-hover:text-[var(--primary)] transition-colors" />
                         </div>
                         <div className="text-center sm:text-left">
                             <h4 className="text-zinc-400 font-bold text-[16px] group-hover:text-white transition-colors">Your Story Could Be Next</h4>
-                            <p className="text-zinc-600 text-[13px] mt-1 font-['Inter',sans-serif]">Book an audit and let's build something extraordinary.</p>
+                            <p className="text-zinc-600 text-[13px] mt-1 font-['Inter',sans-serif]">Book a free call and let's build it.</p>
                         </div>
                     </Link>
 

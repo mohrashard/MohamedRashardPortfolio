@@ -245,7 +245,7 @@ export default function LinkedinHeadlineGenerator() {
                                             Want a viral tool like this for your brand?
                                         </h4>
                                         <p className="text-zinc-300 text-sm md:text-base leading-relaxed mb-8" style={fontBody}>
-                                            Free tools are the highest-converting lead magnets on the internet. Mr² Labs engineers and deploys custom micro-SaaS and AI utilities like this one in 48 hours.
+                                            Free tools are the highest-converting lead magnets on the internet. Mr² Labs engineers and deploys custom micro-SaaS and AI utilities like this one in 72 hours.
                                         </p>
                                         
                                         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

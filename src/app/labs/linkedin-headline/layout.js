@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "LinkedIn Headline Generator | Optimize Profile SEO | Mr² Labs",
+    title: "LinkedIn Headline Generator | Optimize Profile SEO",
     description: "Generate search-optimized, high-converting LinkedIn profile headlines designed for founders, consultants, and operators.",
     keywords: [
         "LinkedIn Headline Generator",

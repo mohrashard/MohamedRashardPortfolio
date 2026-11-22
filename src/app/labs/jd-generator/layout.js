@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "Tech Job Description Generator | Hire Senior Engineers | Mr² Labs",
+    title: "Tech Job Description Generator | Hire Senior Engineers",
     description: "Generate highly specific, stack-aware job descriptions designed to attract senior engineering talent. Eliminate HR fluff and speak directly to top developers.",
     keywords: [
         "Tech Job Description Generator",

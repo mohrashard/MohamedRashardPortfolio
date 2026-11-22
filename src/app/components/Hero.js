@@ -78,7 +78,7 @@ export default function Hero() {
                 >
                     We Ship Your MVP <br className="hidden sm:block" />
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--primary)] via-[var(--accent)] to-zinc-50">
-                        in 48 Hours.
+                        in 72 Hours.
                     </span>
                 </motion.h1>
 
@@ -89,7 +89,7 @@ export default function Hero() {
                     transition={{ duration: 0.7, delay: 0.15 }}
                     className="text-lg sm:text-xl md:text-2xl font-medium text-zinc-200 max-w-2xl mx-auto"
                 >
-                    <span className="text-[var(--primary)] font-semibold">High-performance AI tools and tailored web apps.</span> <span className="block sm:inline">Built to eliminate your technical debt and scale your revenue.</span>
+                    <span className="text-[var(--primary)] font-semibold">Web apps, MVPs and AI tools for founders and agencies.</span> <span className="block sm:inline">Fixed price, built by a senior engineer you talk to directly.</span>
                 </motion.h2>
 
 
@@ -101,13 +101,13 @@ export default function Hero() {
                     className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 pt-4 w-full sm:w-auto"
                 >
                     <MotionLink
-                        href="/services#audit-form"
+                        href="/book"
                         whileHover={{ scale: 1.02 }}
                         whileTap={{ scale: 0.98 }}
                         className="w-full sm:w-auto px-6 py-3 sm:px-8 sm:py-3.5 bg-[var(--primary)] hover:bg-[#0055d4] text-white text-[10px] sm:text-[11px] md:text-xs font-bold tracking-[0.15em] uppercase rounded-full sm:rounded-lg transition-all duration-300 flex items-center justify-center gap-2 shadow-md border border-white/5"
                         style={fontLabel}
                     >
-                        <span>Build Your AI System</span>
+                        <span>Book a Free Call</span>
                         <ArrowUpRight size={14} />
                     </MotionLink>
 
@@ -118,7 +118,7 @@ export default function Hero() {
                         className="w-full sm:w-auto px-6 py-3 sm:px-8 sm:py-3.5 border border-white/10 bg-gradient-to-br from-white/[0.05] to-transparent hover:from-white/[0.08] hover:to-white/[0.02] text-zinc-300 hover:text-white text-[10px] sm:text-[11px] md:text-xs font-bold tracking-[0.15em] uppercase rounded-full sm:rounded-lg backdrop-blur-2xl transition-all duration-300 flex items-center justify-center gap-2 shadow-[0_8px_32px_rgba(0,0,0,0.2)] hover:shadow-[0_8px_32px_rgba(0,0,0,0.3)]"
                         style={fontLabel}
                     >
-                        <span>Explore Solutions</span>
+                        <span>See Our Work</span>
                     </MotionLink>
                 </motion.div>
             </div>

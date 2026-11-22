@@ -1,5 +1,5 @@
 export const metadata = {
-    title: "Competitor Research & Market Gap Analyzer | Mr² Labs",
+    title: "Competitor Research & Market Gap Analyzer",
     description: "Identify your startup's direct competitors, analyze their pricing models, and extract their specific market vulnerabilities. A free diagnostic tool by Mr² Labs.",
     keywords: [
         "Competitor Research Tool",
