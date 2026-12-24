@@ -17,14 +17,14 @@ const Contact = dynamic(() => import("./components/Contact"));
 
 
 export const metadata = {
-    title: { absolute: "Mr² Labs - AI & Software Development Agency" },
-    description: "We build and ship high-performance software, mobile apps, and AI products for founders. MVPs delivered in days, not months.",
+    title: { absolute: "Mr² Labs | 72-Hour MVPs, Websites & AI Automation" },
+    description: "Founder-led studio building websites, 72-hour MVPs and AI automation for startups, plus white-label development for agencies. Fixed quote after a free call.",
     alternates: {
         canonical: "https://mr2labs.com",
     },
     openGraph: {
-        title: "Mr² Labs - AI & Software Development Agency",
-        description: "We build and ship high-performance software, mobile apps, and AI products for founders. MVPs delivered in days, not months.",
+        title: "Mr² Labs | 72-Hour MVPs, Websites & AI Automation",
+        description: "Founder-led studio building websites, 72-hour MVPs and AI automation for startups, plus white-label development for agencies. Fixed quote after a free call.",
         url: "https://mr2labs.com",
         siteName: "Mr² Labs",
         images: [
@@ -40,8 +40,8 @@ export const metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Mr² Labs - AI & Software Development Agency",
-        description: "We build and ship high-performance software, mobile apps, and AI products for founders. MVPs delivered in days, not months.",
+        title: "Mr² Labs | 72-Hour MVPs, Websites & AI Automation",
+        description: "Founder-led studio building websites, 72-hour MVPs and AI automation for startups, plus white-label development for agencies. Fixed quote after a free call.",
         images: ["https://mr2labs.com/og/home.png"],
         creator: "@mr2labs",
     }

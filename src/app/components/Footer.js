@@ -3,8 +3,7 @@
 import React, { useState, useRef } from 'react';
 import Link from 'next/link';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { usePathname, useSearchParams } from 'next/navigation';
-import { Suspense } from 'react';
+import { usePathname } from 'next/navigation';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faCheckCircle, faSpinner, faArrowRight, faExclamationTriangle } from '@fortawesome/free-solid-svg-icons';
 import { faTwitter, faLinkedinIn, faGithub, faFacebookF, faInstagram } from '@fortawesome/free-brands-svg-icons';
@@ -14,32 +13,23 @@ const fontHeadline = { fontFamily: "var(--font-jakarta), 'Plus Jakarta Sans', sa
 const fontBody = { fontFamily: "var(--font-inter), 'Inter', sans-serif" };
 const fontLabel = { fontFamily: "var(--font-geist-mono), 'Geist Mono', monospace" };
 
-function FooterInner() {
+// Reads ?embed in an effect, not with useSearchParams, which would drop the footer and its links from the server HTML.
+export default function Footer() {
     const pathname = usePathname();
-    const searchParams = useSearchParams();
-    const isEmbedParam = searchParams.get('embed') === 'true';
     const [isEmbedded, setIsEmbedded] = useState(false);
 
     React.useEffect(() => {
         try {
-            if (window.self !== window.top || isEmbedParam) {
+            if (window.self !== window.top || new URLSearchParams(window.location.search).get('embed') === 'true') {
                 setIsEmbedded(true);
             }
         } catch (e) {
             setIsEmbedded(true);
         }
-    }, [isEmbedParam]);
+    }, []);
 
-    if (pathname?.startsWith('/admin') || isEmbedded || isEmbedParam) return null;
+    if (pathname?.startsWith('/admin') || isEmbedded) return null;
     return <FooterContent />;
-}
-
-export default function Footer() {
-    return (
-        <Suspense fallback={null}>
-            <FooterInner />
-        </Suspense>
-    );
 }
 
 function FooterContent() {

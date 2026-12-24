@@ -231,6 +231,8 @@ export default async function Post({ params }) {
                             rehypePlugins={[rehypeRaw]}
                             components={{
                                 p: ({ node, ...props }) => <ScrollReveal><p {...props} /></ScrollReveal>,
+                                // The page title is the only h1, so a post's own "# " heading becomes an h2.
+                                h1: ({ node, ...props }) => <ScrollReveal><h2 {...props} /></ScrollReveal>,
                                 h2: ({ node, ...props }) => <ScrollReveal><h2 {...props} /></ScrollReveal>,
                                 h3: ({ node, ...props }) => <ScrollReveal><h3 {...props} /></ScrollReveal>,
                                 h4: ({ node, ...props }) => <ScrollReveal><h4 {...props} /></ScrollReveal>,
