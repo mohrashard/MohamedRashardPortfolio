@@ -129,7 +129,7 @@ export default function KnightGraphicsCaseStudy() {
                 <div className="mb-24">
                     <div className="text-center mb-14" data-animate="fade">
                         <h2 className="text-3xl md:text-4xl font-bold text-white font-['Plus_Jakarta_Sans',sans-serif]">Project 1: The Knight Graphics Website</h2>
-                        <p className="text-zinc-500 mt-3 text-lg font-['Inter',sans-serif]">Next.js, GSAP, Three.js and Tailwind CSS. Live at <a href={knightGraphics.url} target="_blank" rel="noopener" className="text-white underline underline-offset-4 hover:text-[var(--primary)]">knightgraphics.io</a>.</p>
+                        <p className="text-zinc-500 mt-3 text-lg font-['Inter',sans-serif]">Next.js, GSAP, Three.js and Tailwind CSS. Live at <a href={knightGraphics.url} target="_blank" rel="noopener" className="text-white underline underline-offset-4 hover:text-[var(--primary)]">knightgraphics.io</a>. See how we approach <Link href="/web-development-sri-lanka" className="text-white underline underline-offset-4 hover:text-[var(--primary)]">web development in Sri Lanka</Link>.</p>
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                         {siteFeatures.map((f, i) => {

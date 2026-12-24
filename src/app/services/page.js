@@ -574,7 +574,7 @@ export default function Services() {
                                             High-Velocity SaaS
                                         </h2>
                                         <p className="text-zinc-400 leading-relaxed mb-8 text-sm sm:text-base" style={fontBody}>
-                                            Taking raw ideas to live URLs in 72 hours. We architect highly secure, edge-optimized Next.js and Supabase platforms built to handle real traffic immediately.
+                                            Taking raw ideas to live URLs in 72 hours. We architect highly secure, edge-optimized Next.js and Supabase platforms built to handle real traffic immediately. Need a website instead? See <Link href="/web-development-sri-lanka" className="text-white underline underline-offset-4">web development in Sri Lanka</Link>.
                                         </p>
 
                                         <ul className="mb-10 space-y-4 flex-grow">
