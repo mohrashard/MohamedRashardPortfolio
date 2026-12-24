@@ -31,3 +31,6 @@ yarn-error.log*
 
 # graphify generated output
 graphify-out/
+
+# seo-autopilot working notes (this repo is public)
+/seo/
