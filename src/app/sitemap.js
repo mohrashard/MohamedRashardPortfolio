@@ -16,6 +16,7 @@ export default async function sitemap() {
     "/case-studies/knight-graphics",
     "/pricing",
     "/white-label",
+    "/fix-vibe-coded-app",
     "/testimonials",
     "/labs",
     "/blog",

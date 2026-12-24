@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Navbar from "../components/Navbar";
 import FounderCard from "../components/FounderCard";
-import { ArrowUpRight, CheckCircle2, Handshake } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, Handshake, Wrench } from "lucide-react";
 
 const fontHeadline = { fontFamily: "var(--font-jakarta), 'Plus Jakarta Sans', sans-serif" };
 const fontBody = { fontFamily: "var(--font-inter), 'Inter', sans-serif" };
@@ -168,6 +168,14 @@ export default function PricingPage() {
                         <p className="text-zinc-400 text-sm" style={fontBody}>Get wholesale white-label pricing and keep the margin, or earn 20% for every client you refer.</p>
                     </div>
                     <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.15em] text-[var(--primary)]" style={fontLabel}>Partner options <ArrowUpRight size={13} /></span>
+                </Link>
+                <Link href="/fix-vibe-coded-app" className="max-w-6xl mx-auto mt-4 flex flex-col sm:flex-row items-start sm:items-center gap-4 rounded-2xl border border-white/[0.08] bg-white/[0.02] hover:bg-white/[0.04] p-6 transition-colors">
+                    <Wrench className="text-[var(--accent)] shrink-0" size={26} />
+                    <div className="flex-1">
+                        <p className="text-white font-bold" style={fontHeadline}>Built an app with AI and it keeps breaking?</p>
+                        <p className="text-zinc-400 text-sm" style={fontBody}>We repair or rebuild apps made with Lovable, Bolt, v0 or Cursor. From $3,000.</p>
+                    </div>
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.15em] text-[var(--primary)]" style={fontLabel}>App rescue <ArrowUpRight size={13} /></span>
                 </Link>
             </section>
 

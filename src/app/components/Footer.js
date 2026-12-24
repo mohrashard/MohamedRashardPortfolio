@@ -172,6 +172,7 @@ return (
                             <Link href="/testimonials" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Testimonials</Link>
                             <Link href="/pricing" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Pricing</Link>
                             <Link href="/white-label" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>For Agencies</Link>
+                            <Link href="/fix-vibe-coded-app" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>App Rescue</Link>
                             <Link href="/book/direct" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Book a Call</Link>
                         </div>
 

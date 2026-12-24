@@ -7,6 +7,7 @@
 - Business website: from $1,500
 - 72-hour MVP sprint (core product live in 72 hours): from $2,500
 - AI automation or internal tool: from $2,000
+- Repair or rebuild of apps made with AI tools (Lovable, Bolt, v0, Cursor): from $3,000
 - Agencies: white-label at wholesale prices (agency keeps the margin), or a 20% referral fee for introducing a client.
 
 ## Key Pages
@@ -15,6 +16,7 @@
 - [Services](https://mr2labs.com/services): Web apps, React Native mobile apps, MVP sprints and AI automation.
 - [Pricing](https://mr2labs.com/pricing): Starting prices and what is included.
 - [White-Label for Agencies](https://mr2labs.com/white-label): How agencies partner with Mr² Labs (white-label or referral).
+- [Fix a Vibe-Coded App](https://mr2labs.com/fix-vibe-coded-app): Repair or rebuild of apps made with AI tools.
 - [Case Studies](https://mr2labs.com/case-studies): Client, partner and in-house projects.
 - [Testimonials](https://mr2labs.com/testimonials): Feedback from founders and agency partners.
 - [App Cost Estimator](https://mr2labs.com/cost-to-build): Cost breakdowns and stack guides by app type.

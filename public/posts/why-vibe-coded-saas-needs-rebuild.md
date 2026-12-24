@@ -181,6 +181,7 @@ Now, let's build the real engine capable of carrying it.
 
 At **Mr² Labs**, we partner with ambitious founders who have validated their software ideas and need clean, high-velocity engineering to scale. We turn fragile prototypes into rock-solid, production-grade SaaS engines in days—not quarters.
 
+- **See the Service:** [Get your vibe-coded app fixed](/fix-vibe-coded-app)
 - **Explore Options:** [Calculate your project build cost](/cost-to-build)
 - **Get an Audit:** [Request a Free Technical Audit](/services#audit-form)
 - **Direct Strategy:** [Book a 15-minute architecture call](/book/direct)

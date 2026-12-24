@@ -134,6 +134,7 @@ export default function BookingPage({
       });
       const data = await res.json();
       if (data.success) {
+        (window as any).gtag?.('event', 'generate_lead', { event_category: 'booking', event_label: 'Call booked' });
         setBookedLink(data.meetLink);
       } else {
         alert(data.error || 'Failed to book');
