@@ -17,6 +17,7 @@
 - [Pricing](https://mr2labs.com/pricing): Starting prices and what is included.
 - [White-Label for Agencies](https://mr2labs.com/white-label): How agencies partner with Mr² Labs (white-label or referral).
 - [Web Development in Sri Lanka](https://mr2labs.com/web-development-sri-lanka): Websites, online stores and booking systems for businesses in Sri Lanka.
+- [72-Hour MVP](https://mr2labs.com/72-hour-mvp): What fits in the sprint, what waits for version two, cost and a real example.
 - [Fix a Vibe-Coded App](https://mr2labs.com/fix-vibe-coded-app): Repair or rebuild of apps made with AI tools.
 - [Case Studies](https://mr2labs.com/case-studies): Client, partner and in-house projects.
 - [Testimonials](https://mr2labs.com/testimonials): Feedback from founders and agency partners.

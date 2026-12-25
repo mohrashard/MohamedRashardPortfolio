@@ -89,7 +89,7 @@ export default function CostToBuildClient({ data }: CostToBuildClientProps) {
                 </h1>
 
                 <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-light" style={fontBody}>
-                    Select your project type below to see the exact tech stack required, bloated traditional agency quotes, and how <span className="text-[var(--primary)] font-semibold">Mr² Labs ships it in under 72 hours.</span>
+                    Select your project type below to see the exact tech stack required, bloated traditional agency quotes, and how <Link href="/72-hour-mvp" className="text-[var(--primary)] font-semibold hover:underline">Mr² Labs ships it in under 72 hours.</Link>
                 </p>
             </motion.div>
 

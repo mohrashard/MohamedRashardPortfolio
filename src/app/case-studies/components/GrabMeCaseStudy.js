@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import ScrollObserver from '../../services/ScrollObserver';
 import AvailabilityBadge from '../../components/AvailabilityBadge';
@@ -177,7 +178,7 @@ export default function GrabMeCaseStudy() {
                         </div>
                         <h2 className="text-3xl md:text-4xl font-bold text-white font-['Plus_Jakarta_Sans',sans-serif] mb-6">A Fair Marketplace Created</h2>
                         <p className="text-zinc-400 text-base max-w-2xl mx-auto font-['Inter',sans-serif] leading-relaxed mb-10">
-                            By delivering the MVP internally in just 72 hours, we proved that high-quality marketplaces can be built from scratch at unprecedented speed. Technicians now keep their hard-earned money through a flat subscription model, and Sri Lankan families have a reliable, instant way to find help.
+                            By delivering the MVP internally in just 72 hours, we proved that high-quality marketplaces can be built from scratch at unprecedented speed. Technicians now keep their hard-earned money through a flat subscription model, and Sri Lankan families have a reliable, instant way to find help. See what fits in a <Link href="/72-hour-mvp" className="text-white underline underline-offset-4">72-hour MVP sprint</Link>.
                         </p>
                         
                         <a href="/services#audit-form" className="inline-flex items-center gap-3 px-8 py-4 bg-[var(--primary)] text-white rounded-xl font-bold hover:brightness-110 transition-all shadow-md border border-white/5">

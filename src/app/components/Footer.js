@@ -173,6 +173,7 @@ return (
                             <Link href="/pricing" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Pricing</Link>
                             <Link href="/white-label" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>For Agencies</Link>
                             <Link href="/web-development-sri-lanka" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Web Development in Sri Lanka</Link>
+                            <Link href="/72-hour-mvp" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>72-Hour MVP</Link>
                             <Link href="/fix-vibe-coded-app" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>App Rescue</Link>
                             <Link href="/book/direct" className="text-zinc-400 hover:text-[var(--primary)] text-[13px] font-medium transition-colors" style={fontBody}>Book a Call</Link>
                         </div>

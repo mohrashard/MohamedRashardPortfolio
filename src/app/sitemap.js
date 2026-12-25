@@ -17,6 +17,7 @@ export default async function sitemap() {
     "/pricing",
     "/white-label",
     "/web-development-sri-lanka",
+    "/72-hour-mvp",
     "/fix-vibe-coded-app",
     "/testimonials",
     "/labs",
