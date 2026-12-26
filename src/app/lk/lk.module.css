@@ -1,0 +1,156 @@
+/* An iPhone-style list on frosted glass, over a moving blue gradient. Plain CSS, not Tailwind: Tailwind v4 output needs newer
+   browsers than some older phones have. */
+.page {
+    --cell: #0d1f52;
+    --blue: #0066ff; /* Mr² Labs brand blue */
+    --muted: #e3edff;
+    position: relative;
+    display: flex;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 24px 16px;
+    background: #04103a;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, var(--font-inter), Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.4;
+    -webkit-text-size-adjust: 100%;
+}
+.page * { box-sizing: border-box; }
+.page h1, .page h2 { margin: 0; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+.page h1 { font-size: 34px; }
+.page p { margin: 0; color: var(--muted); }
+.page a:focus-visible, .page button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* Soft radial gradients moved with transform only. No blur filter here, so it stays smooth on cheap phones. */
+.sky { position: fixed; top: 0; right: 0; bottom: 0; left: 0; overflow: hidden; background: linear-gradient(160deg, #0a2a8c, #04103a 55%, #0b3fc4); }
+.sky i { position: absolute; width: 110vmax; height: 110vmax; margin: -55vmax 0 0 -55vmax; border-radius: 50%; will-change: transform; animation: drift 14s ease-in-out infinite alternate; }
+.sky i:nth-child(1) { top: 8%; left: 10%; background: radial-gradient(closest-side, #0066ff, rgba(0, 102, 255, 0)); --x: 46vw; --y: 22vh; }
+.sky i:nth-child(2) { top: 92%; left: 85%; width: 90vmax; height: 90vmax; background: radial-gradient(closest-side, #6cc4ff, rgba(108, 196, 255, 0)); --x: -70vw; --y: -18vh; animation-duration: 11s; }
+.sky i:nth-child(3) { top: 45%; left: 100%; width: 90vmax; height: 90vmax; background: radial-gradient(closest-side, #020a2b, rgba(2, 10, 43, 0)); --x: -80vw; --y: 26vh; animation-duration: 17s; }
+.sky i:nth-child(4) { top: 4%; left: 95%; width: 62vmax; height: 62vmax; margin: -31vmax 0 0 -31vmax; background: radial-gradient(closest-side, #eaf6ff, rgba(190, 228, 255, 0.55) 45%, rgba(190, 228, 255, 0)); --x: -85vw; --y: 8vh; animation-duration: 13s; }
+.sky i:nth-child(5) { top: 100%; left: 8%; width: 58vmax; height: 58vmax; margin: -29vmax 0 0 -29vmax; background: radial-gradient(closest-side, #ffffff, rgba(170, 218, 255, 0.5) 45%, rgba(170, 218, 255, 0)); --x: 78vw; --y: -10vh; animation-duration: 10s; }
+
+/* The navy tint keeps white text readable even when the white part of the gradient passes behind. */
+.column {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    margin: auto;
+    padding: 28px 14px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    border-radius: 36px;
+    background: rgba(4, 16, 58, 0.8);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 24px 60px rgba(2, 8, 36, 0.35);
+    text-align: center;
+}
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+    .column { background: linear-gradient(160deg, rgba(8, 28, 92, 0.62), rgba(4, 16, 58, 0.68)); -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%); }
+}
+.icon { display: block; width: 112px; height: 112px; margin: 0 auto 18px; border-radius: 26px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5), 0 10px 30px rgba(0, 102, 255, 0.45); }
+.page .lead { margin-top: 6px; }
+
+.list { margin-top: 24px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 24px; background: rgba(4, 14, 52, 0.28); text-align: left; }
+.page .row {
+    display: flex;
+    align-items: center;
+    min-height: 72px;
+    padding-left: 16px;
+    color: #fff;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.15s;
+}
+.page .row:active { background-color: rgba(255, 255, 255, 0.18); }
+.page .row:focus-visible { outline-offset: -3px; }
+@media (hover: hover) { .row:hover { background-color: rgba(255, 255, 255, 0.1); } }
+.tile { display: flex; flex: none; align-items: center; justify-content: center; width: 42px; height: 42px; margin-right: 14px; border-radius: 11px; }
+.green { background: #1fa855; }
+.blue { background: var(--blue); }
+.text { flex: 1; min-width: 0; padding: 12px 0; }
+.text strong, .text small { display: block; }
+.text strong { font-size: 17px; font-weight: 600; }
+.text small { color: var(--muted); font-size: 15px; }
+.chevron { flex: none; margin: 0 14px 0 8px; color: #c3d6ff; }
+/* Separator starts after the icon, as on iPhone. */
+.row + .row { background-image: linear-gradient(rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.16)); background-repeat: no-repeat; background-position: 72px 0; background-size: 100% 1px; }
+
+.help { min-height: 44px; margin-top: 4px; padding: 0 12px; border: 0; background: none; color: var(--muted); font: inherit; font-size: 15px; cursor: pointer; }
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 52px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--blue);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.button svg { flex: none; margin-right: 8px; }
+
+.dialog {
+    width: calc(100% - 32px);
+    max-width: 400px;
+    max-height: calc(100% - 32px);
+    margin: auto;
+    padding: 0;
+    overflow-y: auto;
+    border: 0;
+    border-radius: 28px;
+    background: var(--cell);
+    color: #fff;
+    text-align: left;
+}
+.dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
+.sheet { position: relative; padding: 24px; }
+.page .sheet h2 { padding-right: 48px; font-size: 28px; }
+.sheet h2 + p { margin-top: 10px; }
+.sheet ol { margin: 18px 0 22px; padding-left: 22px; list-style: decimal; }
+.sheet li + li { margin-top: 6px; }
+.closeButton {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: #28407f;
+    color: #fff;
+    cursor: pointer;
+}
+.page .status { margin-top: 8px; font-size: 15px; text-align: center; }
+.page .link { margin-top: 4px; color: #fff; font-size: 15px; text-align: center; word-break: break-all; -webkit-user-select: all; user-select: all; }
+.page .tip { margin-top: 16px; font-size: 15px; }
+
+/* Small phones and short in-app browsers: keep all four links on the first screen. */
+@media (max-height: 640px) {
+    .page { padding-top: 14px; padding-bottom: 8px; }
+    .column { padding-top: 14px; padding-bottom: 2px; }
+    .icon { width: 72px; height: 72px; margin-bottom: 8px; border-radius: 17px; }
+    .page h1 { font-size: 28px; }
+    .page .lead { margin-top: 2px; font-size: 15px; }
+    .list { margin-top: 12px; }
+    .page .row { min-height: 62px; }
+    .text { padding: 8px 0; }
+    .help { margin-top: 2px; }
+}
+@media (max-width: 359px) {
+    .text strong { font-size: 16px; }
+}
+
+@keyframes drift {
+    from { transform: translate3d(0, 0, 0) scale(1); }
+    to { transform: translate3d(var(--x), var(--y), 0) scale(1.15); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .sky i { animation: none; }
+}

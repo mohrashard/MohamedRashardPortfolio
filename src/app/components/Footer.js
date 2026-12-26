@@ -28,7 +28,7 @@ export default function Footer() {
         }
     }, []);
 
-    if (pathname?.startsWith('/admin') || isEmbedded) return null;
+    if (pathname?.startsWith('/admin') || pathname === '/lk' || isEmbedded) return null;
     return <FooterContent />;
 }
 
