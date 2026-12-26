@@ -14,14 +14,14 @@ const fontBody = { fontFamily: "var(--font-inter), 'Inter', sans-serif" };
 const fontLabel = { fontFamily: "var(--font-geist-mono), 'Geist Mono', monospace" };
 
 const description =
-    "White-label web and app development for design, branding and marketing agencies. We build the websites, online stores, booking systems and apps. You keep the client, the brand and the margin.";
+    "White-label Next.js, web and app development for agencies. We build websites, online stores, booking systems and apps under your brand. You keep the client and margin.";
 
 export const metadata = {
-    title: "White-Label Web & App Development for Agencies",
+    title: "White-Label Next.js & Web Development for Agencies",
     description,
     alternates: { canonical: "https://mr2labs.com/white-label" },
     openGraph: {
-        title: "White-Label Web & App Development for Agencies | Mr² Labs",
+        title: "White-Label Next.js & Web Development for Agencies | Mr² Labs",
         description,
         url: "https://mr2labs.com/white-label",
         siteName: "Mr² Labs",
@@ -47,6 +47,7 @@ const steps = [
 ];
 
 const faqs = [
+    { q: "Do you do white-label Next.js development?", a: "Yes. We build Next.js websites, online stores and booking platforms that agencies deliver under their own brand, for a fixed quote." },
     { q: "Will my client know you built it?", a: "No. We work entirely under your agency's name, never contact your client directly unless you ask us to, and we're happy to sign an NDA." },
     { q: "How does the white-label pricing work?", a: "We give you a fixed wholesale price. You set whatever price you like for your client and keep the difference. For example, we quote $5,000, you charge $8,000, and the $3,000 margin is yours." },
     { q: "How does the referral option work?", a: "If you'd rather not manage the project, introduce the client to us. We quote, build and support it directly, and you earn a 20% referral fee on the project value. A $5,000 project pays you $1,000." },
@@ -164,6 +165,21 @@ export default function WhiteLabelPage() {
                                 <p className="text-zinc-400 text-sm leading-relaxed" style={fontBody}>{desc}</p>
                             </div>
                         ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* NEXT.JS */}
+            <section className="px-5 sm:px-8 pb-24">
+                <div className="max-w-3xl mx-auto">
+                    <h2 className="text-3xl sm:text-4xl font-extrabold text-white text-center tracking-tight mb-8" style={fontHeadline}>White-label Next.js development</h2>
+                    <div className="space-y-4 text-zinc-400 leading-relaxed" style={fontBody}>
+                        <p>
+                            We build Next.js websites, online stores and booking platforms that your agency delivers under its own brand. You send the brief, we quote a fixed price, and you review progress on a private staging link.
+                        </p>
+                        <p>
+                            Both platforms we have built for Knight Graphics&rsquo; clients run on Next.js and Supabase. The online grocery store takes card payments through Stripe and has an admin dashboard for products, orders and customers. The tour booking platform takes payments through PayHere, converts currencies live for overseas visitors and has an 8-module admin panel.
+                        </p>
                     </div>
                 </div>
             </section>
