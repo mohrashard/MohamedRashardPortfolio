@@ -21,6 +21,8 @@ Many students and junior developers believe AI can [build an entire app](/cost-t
 
 AI is great at **generating code snippets, fixing errors, and speeding up routine tasks**. But you, the developer, remain the architect. The one in charge.  
 
+Already built an app with Lovable or Bolt and now it keeps breaking? See how we [fix a vibe-coded app](/fix-vibe-coded-app).
+
 **Key takeaway:** *AI won't replace you if you know how to use it. But without AI, you risk coding like it's still 2002.*  
 
 ---
