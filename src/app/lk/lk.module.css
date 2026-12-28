@@ -118,7 +118,7 @@
     max-height: calc(100% - 32px);
     margin: auto;
     padding: 0;
-    overflow-y: auto;
+    overflow: hidden;
     border: 0;
     border-radius: 28px;
     background: var(--cell);
@@ -126,7 +126,20 @@
     text-align: left;
 }
 .dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
-.sheet { position: relative; padding: 24px; }
+.dialog[open] { display: flex; }
+/* The sheet scrolls inside the dialog, so the scrollbar cannot cut into the rounded corners. */
+.sheet { position: relative; flex: 1; min-width: 0; padding: 24px; overflow-y: auto; overscroll-behavior: contain; }
+/* The browser focuses the sheet on opening so arrow keys scroll it. No ring needed around the whole card. */
+.sheet:focus { outline: none; }
+.sheet::-webkit-scrollbar, .link::-webkit-scrollbar { width: 6px; }
+.sheet::-webkit-scrollbar-track, .link::-webkit-scrollbar-track { background: transparent; }
+.sheet::-webkit-scrollbar-track { margin: 28px 0; }
+.sheet::-webkit-scrollbar-thumb, .link::-webkit-scrollbar-thumb { border-radius: 6px; background: #5f7cc4; }
+.sheet::-webkit-scrollbar-thumb:hover, .link::-webkit-scrollbar-thumb:hover { background: #7f9ad6; }
+/* Firefox only: in Chrome these properties would switch off the styles above. */
+@supports not selector(::-webkit-scrollbar) {
+    .sheet, .link { scrollbar-width: thin; scrollbar-color: #5f7cc4 transparent; }
+}
 .page .sheet h2 { padding-right: 48px; font-size: 28px; }
 .sheet h2 + p { margin-top: 10px; }
 .sheet ol { margin: 18px 0 22px; padding-left: 22px; list-style: decimal; }
