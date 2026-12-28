@@ -61,9 +61,10 @@
     -webkit-tap-highlight-color: transparent;
     transition: background-color 0.15s;
 }
-.page .row:active { background-color: rgba(255, 255, 255, 0.18); }
+.page button.row { width: 100%; padding-top: 0; padding-right: 0; padding-bottom: 0; border: 0; background-color: transparent; font: inherit; text-align: left; cursor: pointer; }
+.page .row:active, .page button.row:active { background-color: rgba(255, 255, 255, 0.18); }
 .page .row:focus-visible { outline-offset: -3px; }
-@media (hover: hover) { .row:hover { background-color: rgba(255, 255, 255, 0.1); } }
+@media (hover: hover) { .page .row:hover { background-color: rgba(255, 255, 255, 0.1); } }
 .tile { display: flex; flex: none; align-items: center; justify-content: center; width: 42px; height: 42px; margin-right: 14px; border-radius: 11px; }
 .green { background: #1fa855; }
 .blue { background: var(--blue); }
@@ -90,6 +91,25 @@
     font-weight: 600;
     cursor: pointer;
 }
+.field { display: block; margin-top: 16px; font-size: 15px; font-weight: 600; }
+.field input, .field textarea {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 6px;
+    padding: 11px 14px;
+    border: 1px solid #7f9ad6;
+    border-radius: 12px;
+    background: #081640;
+    color: #fff;
+    font: inherit;
+    font-size: 17px; /* Under 16px, iPhones zoom in when a field is tapped. */
+    font-weight: 400;
+    resize: vertical;
+}
+.field input::placeholder, .field textarea::placeholder { color: #a9bbe6; opacity: 1; }
+.field input:focus, .field textarea:focus { outline: 2px solid #fff; outline-offset: 1px; }
+.page .send { margin-top: 20px; background: #157a3d; }
 .button svg { flex: none; margin-right: 8px; }
 
 .dialog {
@@ -128,7 +148,7 @@
     cursor: pointer;
 }
 .page .status { margin-top: 8px; font-size: 15px; text-align: center; }
-.page .link { margin-top: 4px; color: #fff; font-size: 15px; text-align: center; word-break: break-all; -webkit-user-select: all; user-select: all; }
+.page .link { max-height: 84px; overflow-y: auto; margin-top: 4px; color: #fff; font-size: 15px; text-align: center; word-break: break-all; -webkit-user-select: all; user-select: all; }
 .page .tip { margin-top: 16px; font-size: 15px; }
 
 /* Small phones and short in-app browsers: keep all four links on the first screen. */

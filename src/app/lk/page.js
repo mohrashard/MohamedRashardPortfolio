@@ -6,7 +6,7 @@ import styles from "./lk.module.css";
 // in robots.js: a crawler has to be able to open the page to see the noindex below.
 const url = "https://mr2labs.com/lk";
 const title = "Win With AI | Mohamed Rashard";
-const description = "Join the Win With AI WhatsApp community for Sri Lankans, book a free call, chat with me, or read my case studies.";
+const description = "Join the Win With AI WhatsApp community for Sri Lankans, tell me what you need built, chat with me, or read my case studies.";
 const image = { url: "https://mr2labs.com/og/win-with-ai.jpg", width: 1200, height: 630, alt: "Win With AI logo" };
 
 export const metadata = {
