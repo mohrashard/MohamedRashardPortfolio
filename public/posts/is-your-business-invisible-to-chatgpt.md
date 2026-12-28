@@ -2,7 +2,7 @@
 title: "Is Your Business Invisible to ChatGPT? The GEO Guide for 2026"
 date: "2026-09-16"
 author: "Mohamed Rashard Rizmi"
-description: "Over 40% of local searches happen inside ChatGPT, Perplexity, and Google AI Overviews. Learn how Generative Engine Optimization (GEO) replaces traditional SEO in 2026 and how to make your business AI-verifiable."
+description: "Buyers now get local recommendations from ChatGPT, Perplexity and Google AI Overviews. Learn how Generative Engine Optimization (GEO) replaces traditional SEO in 2026 and how to make your business AI-verifiable."
 keywords: "Is Your Business Invisible to ChatGPT, Generative Engine Optimization, GEO guide 2026, SEO vs GEO, AI search optimization, ChatGPT SEO, Perplexity optimization, Answer Engine Optimization AEO, Mohamed Rashard, Mr² Labs"
 image: "/posts/is-your-business-invisible-to-chatgpt.webp"
 category: "Generative AI"
@@ -193,7 +193,7 @@ Because AI models constantly update their retrieval pipelines and web indexes, w
 
 ## Key Takeaways
 
-- **40%+ of local and service searches** now occur within conversational AI platforms instead of traditional blue link search results.
+- **Many local and service searches** are now answered by AI assistants and AI Overviews, not only by traditional blue link results.
 - **Unstructured websites are invisible to AI**, because LLMs require machine-readable JSON-LD schema and entity verification to cite a business.
 - **Combining SEO, AEO, and GEO** creates a future-proof funnel that captures traditional searchers, snippet readers, and AI power users.
 - **Mr² Labs** builds entity-optimized web systems designed to turn AI search visibility into high-ticket inbound leads.
