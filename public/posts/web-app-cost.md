@@ -43,6 +43,8 @@ Who builds your web app matters just as much as what you want to build. Team com
 - **Geographic Location**  
   The cost of development varies globally. Developers in North America and Western Europe charge higher rates compared to developers in Eastern Europe, India, or Southeast Asia. For example, a U.S. developer may charge $100-$200/hour, while a developer in India may charge $25-$50/hour for the same work.
 
+  Mr² Labs builds from Colombo. Our page on [web development in Sri Lanka](/web-development-sri-lanka) explains what we make and how we work.
+
 - **Experience Level**  
   Highly experienced developers or specialized teams may charge premium rates, but they deliver higher-quality code, fewer bugs, and faster turnaround times, which can save money in the long term.
 
