@@ -151,7 +151,7 @@ Not an automated linter. Not ChatGPT. An actual systems architect whose sole inc
 ### 3. Rebuild the Core Before the Crisis
 The most catastrophic time to rebuild is when your servers are crashing, angry customers are emailing support, and churn is spiking. 
 
-The best time to rebuild is **in the quiet zone between validation and scale**—when you have 20 to 100 paying customers and predictable usage. Because you already know the exact features your users care about, an experienced dev team can build a clean, production-grade Next.js core in days rather than months ([learn how we ship custom production MVPs in 48 hours](/blog/how-to-launch-custom-ai-mvp-48-hours)).
+The best time to rebuild is **in the quiet zone between validation and scale**—when you have 20 to 100 paying customers and predictable usage. Because you already know the exact features your users care about, an experienced dev team can build a clean, production-grade Next.js core in days rather than months ([learn how we ship custom production MVPs in 72 hours](/blog/how-to-launch-custom-ai-mvp-48-hours)).
 
 ### 4. Strip the Bloat and Rebuild Only What Matters
 Most vibe-coded apps accumulate 70% dead weight—features generated on a whim that zero active users click. 

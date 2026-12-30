@@ -113,7 +113,7 @@ Below is an example of the machine-readable JSON-LD structured data that an enti
         "itemOffered": {
           "@type": "Service",
           "name": "Fast AI MVP Development",
-          "description": "48-hour custom AI application builds and rapid prototyping."
+          "description": "72-hour custom AI application builds and rapid prototyping."
         }
       }
     ]
