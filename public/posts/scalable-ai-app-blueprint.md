@@ -50,7 +50,7 @@ A production-grade application must be built for the real world. We architect ou
 
 ## The Foundation is Everything
 
-You don't need a massive, bloated development cycle to achieve this level of quality. With the right architecture in place, it is entirely possible to go from a raw idea to a fully launched, secured application in a rapid 48 to 72-hour sprint.
+You don't need a massive, bloated development cycle to achieve this level of quality. With the right architecture in place, it is entirely possible to go from a raw idea to a fully launched, secured application in a rapid 72-hour sprint.
 
 The difference between an app that dominates a niche and an app that drains a founder's bank account isn't the idea-it's the execution.
 

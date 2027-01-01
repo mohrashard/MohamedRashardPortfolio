@@ -54,7 +54,7 @@
             "timeToBuild": "2 - 6 weeks",
             "teamRequired": "1 UI/UX Designer, 1 Web Developer"
         },
-        "mr2LabsHook": "Stop overpaying expensive agencies for simple landing pages. See how we get you live and converting in just 48 to 72 hours."
+        "mr2LabsHook": "Stop overpaying expensive agencies for simple landing pages. See how we get you live and converting in just 72 hours."
     },
     {
         "slug": "ai-personalized-outreach-agent",
@@ -92,7 +92,7 @@
             "timeToBuild": "2 - 3 months",
             "teamRequired": "1 AI Engineer, 1 Full-Stack Developer"
         },
-        "mr2LabsHook": "Traditional agencies overcomplicate RAG. We deploy production-ready internal knowledge bases in 48 hours."
+        "mr2LabsHook": "Traditional agencies overcomplicate RAG. We deploy production-ready internal knowledge bases in 72 hours."
     },
     {
         "slug": "programmatic-seo-content-generator",
