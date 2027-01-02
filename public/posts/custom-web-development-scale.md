@@ -92,5 +92,7 @@ Businesses with complex workflows, unique product offerings, or high security ne
 
 If your business needs a custom web or AI solution, this is exactly the type of problem I help solve.
 
+Mr² Labs is based in Colombo. Our page on [web development in Sri Lanka](/web-development-sri-lanka) explains what we build and how we work.
+
 ---
 
